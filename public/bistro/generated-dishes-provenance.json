@@ -1,0 +1,544 @@
+{
+  "created": "2026-11-08",
+  "status": "AI-generated illustrative concepts; kitchen plating and recipe accuracy not verified.",
+  "images": [
+    {
+      "code": "B2",
+      "name": "Granola Bowl",
+      "ingredients": "Seasonal fresh fruit, yogurt and homemade granola.",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-6ea28c1a-30e9-4595-a9fe-ce5179ee8f4a.png",
+      "asset": "/bistro/refined-dishes/b2.png"
+    },
+    {
+      "code": "B5",
+      "name": "Scrambled Eggs on Toast",
+      "ingredients": "Multigrain bread or sourdough and 3 eggs.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-6acb7bbd-3346-468e-873d-9843e21d1af1.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Scrambled Eggs on Toast. Ingredients and approximate portion: Multigrain bread or sourdough and 3 eggs..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/b5.png"
+    },
+    {
+      "code": "B7",
+      "name": "Avocado, Scrambled Eggs & Shrimp",
+      "ingredients": "Multigrain bread or sourdough, avocado mash, scrambled eggs and 50g shrimp.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-222876d5-7db4-42df-b7aa-2fca4f2839e5.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Avocado, Scrambled Eggs & Shrimp. Ingredients and approximate portion: Multigrain bread or sourdough, avocado mash, scrambled eggs and 50g shrimp..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/b7.png"
+    },
+    {
+      "code": "B6",
+      "name": "Avocado & Poached Eggs",
+      "ingredients": "Multigrain bread or sourdough, avocado mash and 2 poached eggs.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-a7e0e9ca-59aa-4b96-b248-dff30ab6fb9b.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Avocado & Poached Eggs. Ingredients and approximate portion: Multigrain bread or sourdough, avocado mash and 2 poached eggs..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/b6.png"
+    },
+    {
+      "code": "B9",
+      "name": "Cheese & Egg Sandwich",
+      "ingredients": "Bread, cheese and eggs.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-13c014ac-8073-420d-90dc-b785653fac5a.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Cheese & Egg Sandwich. Ingredients and approximate portion: Bread, cheese and eggs..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/b9.png"
+    },
+    {
+      "code": "B8",
+      "name": "Tuna Sandwich",
+      "ingredients": "Bread, canned tuna, mayo, corn, cherry tomatoes and green salad.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-8014bd01-b09b-4310-97d5-37f777ac7fb6.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Tuna Sandwich. Ingredients and approximate portion: Bread, canned tuna, mayo, corn, cherry tomatoes and green salad..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/b8.png"
+    },
+    {
+      "code": "B10",
+      "name": "Avocado, Chicken & Egg Sandwich",
+      "ingredients": "Bread, 100g chicken breast, avocado, fried egg and spicy aioli.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-7ab3e929-b8b8-434a-99e4-503e55358710.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Avocado, Chicken & Egg Sandwich. Ingredients and approximate portion: Bread, 100g chicken breast, avocado, fried egg and spicy aioli..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/b10.png"
+    },
+    {
+      "code": "TH5",
+      "name": "Wok Chicken",
+      "ingredients": "Rice, chicken breast, bell pepper, zucchini, broccoli, carrot and mushroom.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-19142fa1-3bfd-4239-bcbd-08351e9f8727.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Wok Chicken. Ingredients and approximate portion: Rice, chicken breast, bell pepper, zucchini, broccoli, carrot and mushroom..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/th5.png"
+    },
+    {
+      "code": "TH4",
+      "name": "Red Curry with Grilled Salmon",
+      "ingredients": "Rice, grilled salmon, bell pepper, zucchini, broccoli and carrot.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-2218e4d9-4c3a-420d-8439-c89ac880c5e8.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Red Curry with Grilled Salmon. Ingredients and approximate portion: Rice, grilled salmon, bell pepper, zucchini, broccoli and carrot..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/th4.png"
+    },
+    {
+      "code": "TH6",
+      "name": "Stir-Fried Asparagus with Shrimp",
+      "ingredients": "Rice, shrimp and asparagus.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-744eb9b2-f62a-4d10-8ca4-7b60bf69201e.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Stir-Fried Asparagus with Shrimp. Ingredients and approximate portion: Rice, shrimp and asparagus..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/th6.png"
+    },
+    {
+      "code": "TH10",
+      "name": "Tom Kha",
+      "ingredients": "Choice of protein, galangal, lemongrass, kaffir lime leaves, chili, lime, mushroom and coconut milk.",
+      "assumption": "Chicken is the illustrative protein choice.",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-dc28b7c3-8d16-4576-be27-2628e6a2c3f9.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Tom Kha. Ingredients and approximate portion: Choice of protein, galangal, lemongrass, kaffir lime leaves, chili, lime, mushroom and coconut milk.. Chicken is the illustrative protein choice.  Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/th10.png"
+    },
+    {
+      "code": "TH7",
+      "name": "Wok Ground Beef with Pepper Sauce",
+      "ingredients": "Rice, ground beef, bell pepper, zucchini, broccoli, carrot and mushroom.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-042066e1-949f-4a90-935d-917eb92410cd.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Wok Ground Beef with Pepper Sauce. Ingredients and approximate portion: Rice, ground beef, bell pepper, zucchini, broccoli, carrot and mushroom..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/th7.png"
+    },
+    {
+      "code": "TH8",
+      "name": "Rice & Chicken with Thai Spicy Dipping Sauce",
+      "ingredients": "Rice, chicken, broccoli, carrot, pumpkin, radish, corn, cherry tomatoes, green salad and sauce.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-35124e7c-732c-430c-9fb5-fe821e28b2b0.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Rice & Chicken with Thai Spicy Dipping Sauce. Ingredients and approximate portion: Rice, chicken, broccoli, carrot, pumpkin, radish, corn, cherry tomatoes, green salad and sauce..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/th8.png"
+    },
+    {
+      "code": "TH11",
+      "name": "Massaman Curry",
+      "ingredients": "Choice of protein, potatoes, carrot, peanut, coconut milk, Massaman curry paste, cinnamon and onion.",
+      "assumption": "Chicken is the illustrative protein choice.",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-7c9dab04-9813-4f28-bf8e-97171b7c1f87.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Massaman Curry. Ingredients and approximate portion: Choice of protein, potatoes, carrot, peanut, coconut milk, Massaman curry paste, cinnamon and onion.. Chicken is the illustrative protein choice.  Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/th11.png"
+    },
+    {
+      "code": "A2",
+      "name": "Stir-Fried Curry Paste",
+      "ingredients": "Cooked to order with your choice of protein and rice.",
+      "assumption": "Chicken is the illustrative protein choice.",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-aaf9a036-3c17-4f5d-b9e1-0bec5f933335.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Stir-Fried Curry Paste. Ingredients and approximate portion: Cooked to order with your choice of protein and rice.. Chicken is the illustrative protein choice.  Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/a2.png"
+    },
+    {
+      "code": "TH12",
+      "name": "Yum Lao",
+      "ingredients": "",
+      "assumption": "Illustrative Lao-style spicy vegetable salad with shredded green papaya, tomato, lime and chili; exact kitchen recipe unconfirmed.",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-f3ae3ed7-57b0-409e-9733-18903475f5e5.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Yum Lao. Ingredients and approximate portion: Illustrative Lao-style spicy vegetable salad with shredded green papaya, tomato, lime and chili; exact kitchen recipe unconfirmed..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/th12.png"
+    },
+    {
+      "code": "A3",
+      "name": "Stir-Fried Garlic & Pepper",
+      "ingredients": "Cooked to order with your choice of protein and rice.",
+      "assumption": "Chicken is the illustrative protein choice.",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-765b5ea7-2f34-4cc9-ac9c-dd1a321ea26a.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Stir-Fried Garlic & Pepper. Ingredients and approximate portion: Cooked to order with your choice of protein and rice.. Chicken is the illustrative protein choice.  Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/a3.png"
+    },
+    {
+      "code": "A4",
+      "name": "Stir-Fried Chili & Salt",
+      "ingredients": "",
+      "assumption": "Illustrative chicken stir-fried with chili, salt, garlic and spring onion, steamed rice.",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-5e714cd3-24a1-4a15-8bed-dc4e17c0a790.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Stir-Fried Chili & Salt. Ingredients and approximate portion: Illustrative chicken stir-fried with chili, salt, garlic and spring onion, steamed rice..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/a4.png"
+    },
+    {
+      "code": "A5",
+      "name": "Stir-Fried Fresh Chili",
+      "ingredients": "",
+      "assumption": "Illustrative chicken stir-fried with fresh chili and onion, steamed rice.",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-8843e53c-0149-47ae-a0ac-cf647da3bf46.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Stir-Fried Fresh Chili. Ingredients and approximate portion: Illustrative chicken stir-fried with fresh chili and onion, steamed rice..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/a5.png"
+    },
+    {
+      "code": "A9",
+      "name": "Rice & Spicy Salad",
+      "ingredients": "",
+      "assumption": "Illustrative rice with Thai spicy minced chicken salad, shallot and herbs.",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-5268718b-cc23-435a-bf8e-2bb37c077748.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Rice & Spicy Salad. Ingredients and approximate portion: Illustrative rice with Thai spicy minced chicken salad, shallot and herbs..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/a9.png"
+    },
+    {
+      "code": "A6",
+      "name": "Fried Rice",
+      "ingredients": "",
+      "assumption": "Illustrative Thai chicken egg fried rice with carrot and spring onion.",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-0704f27b-092d-4db8-943b-c1d270277e1d.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Fried Rice. Ingredients and approximate portion: Illustrative Thai chicken egg fried rice with carrot and spring onion..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/a6.png"
+    },
+    {
+      "code": "A7",
+      "name": "Tom Yum Fried Rice",
+      "ingredients": "",
+      "assumption": "Illustrative chicken tom yum fried rice with mushroom, lemongrass, lime and chili.",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-f5f8d6e9-aa3b-4302-b5ca-939f060a518f.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Tom Yum Fried Rice. Ingredients and approximate portion: Illustrative chicken tom yum fried rice with mushroom, lemongrass, lime and chili..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/a7.png"
+    },
+    {
+      "code": "A10",
+      "name": "Spicy Instant Noodle Salad",
+      "ingredients": "",
+      "assumption": "Illustrative Thai spicy instant wheat noodle salad with chicken, tomato, onion, chili and lime.",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-ce7f499a-46c7-4825-a394-76bd6148229f.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Spicy Instant Noodle Salad. Ingredients and approximate portion: Illustrative Thai spicy instant wheat noodle salad with chicken, tomato, onion, chili and lime..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/a10.png"
+    },
+    {
+      "code": "A11",
+      "name": "Spicy Glass Noodle Salad",
+      "ingredients": "",
+      "assumption": "Illustrative Thai spicy fine glass noodle salad with chicken, tomato, onion, chili and lime.",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-252196bb-c728-46ff-8eff-edeb7706ec88.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Spicy Glass Noodle Salad. Ingredients and approximate portion: Illustrative Thai spicy fine glass noodle salad with chicken, tomato, onion, chili and lime..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/a11.png"
+    },
+    {
+      "code": "A12",
+      "name": "Spicy Crystal Noodle Salad",
+      "ingredients": "",
+      "assumption": "Illustrative Thai spicy clear crystal noodle salad with chicken, tomato, onion, chili and lime; exact noodle type unconfirmed.",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-1c5388e1-0132-4f50-9e18-c4bb8ec28672.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Spicy Crystal Noodle Salad. Ingredients and approximate portion: Illustrative Thai spicy clear crystal noodle salad with chicken, tomato, onion, chili and lime; exact noodle type unconfirmed..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/a12.png"
+    },
+    {
+      "code": "S5",
+      "name": "Chicken Salad",
+      "ingredients": "200g chicken breast, quinoa, mixed salad, cherry tomatoes, mango and sauce.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-b27747e4-2e25-4f3d-bef1-2de83bc9c156.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Chicken Salad. Ingredients and approximate portion: 200g chicken breast, quinoa, mixed salad, cherry tomatoes, mango and sauce..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/s5.png"
+    },
+    {
+      "code": "S4",
+      "name": "Shrimp Salad",
+      "ingredients": "100g shrimp, quinoa, mixed salad, cherry tomatoes, mango and sauce.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-50b45fb4-0a03-475b-9fd7-ee3e114132f1.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Shrimp Salad. Ingredients and approximate portion: 100g shrimp, quinoa, mixed salad, cherry tomatoes, mango and sauce..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/s4.png"
+    },
+    {
+      "code": "S3",
+      "name": "Muscle Bistro Caesar Salad",
+      "ingredients": "200g chicken breast, bacon, cos lettuce, Parmesan, croutons and Caesar sauce.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-e58bd85f-707f-4531-aba0-688f1ec59480.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Muscle Bistro Caesar Salad. Ingredients and approximate portion: 200g chicken breast, bacon, cos lettuce, Parmesan, croutons and Caesar sauce..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/s3.png"
+    },
+    {
+      "code": "S9",
+      "name": "Boiled Eggs Salad",
+      "ingredients": "Three boiled eggs, green salad, cherry tomatoes, radish, Japanese cucumber and sauce.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-d7bdb17a-6382-4dea-9bd0-33dd47aa1add.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Boiled Eggs Salad. Ingredients and approximate portion: Three boiled eggs, green salad, cherry tomatoes, radish, Japanese cucumber and sauce..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "correction": "Six egg halves represent three whole boiled eggs.",
+      "asset": "/bistro/refined-dishes/s9.png"
+    },
+    {
+      "code": "S6",
+      "name": "Tuna Salad",
+      "ingredients": "150g canned tuna, quinoa, green salad, cherry tomatoes, mango and sauce.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-addac736-a798-40c7-af96-6e8deb7eaf32.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Tuna Salad. Ingredients and approximate portion: 150g canned tuna, quinoa, green salad, cherry tomatoes, mango and sauce..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/s6.png"
+    },
+    {
+      "code": "S7",
+      "name": "Tenderloin Beef Salad",
+      "ingredients": "200g tenderloin beef, quinoa, green salad, cherry tomatoes, mango and sauce.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-1c7bad57-378c-427f-a1df-596aa176b199.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Tenderloin Beef Salad. Ingredients and approximate portion: 200g tenderloin beef, quinoa, green salad, cherry tomatoes, mango and sauce..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/s7.png"
+    },
+    {
+      "code": "P3",
+      "name": "Pad Kee Mao",
+      "ingredients": "Spaghetti, drunken sauce, roasted vegetables and 100g chicken breast.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-a4e64198-5198-4dfb-a369-08ac2a870f12.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Pad Kee Mao. Ingredients and approximate portion: Spaghetti, drunken sauce, roasted vegetables and 100g chicken breast..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/p3.png"
+    },
+    {
+      "code": "S10",
+      "name": "Spicy Avocado Salad",
+      "ingredients": "150g canned tuna, green salad, cherry tomatoes, chili and Thai spicy sauce.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-f4f531bd-89dc-4960-865b-2a5aea2c9a50.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Spicy Avocado Salad. Ingredients and approximate portion: 150g canned tuna, green salad, cherry tomatoes, chili and Thai spicy sauce..  Include avocado as implied by dish name; discrepancy in listed ingredients flagged for kitchen review. Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "recipeReview": "Title says avocado but ingredient list omits it; illustration includes avocado.",
+      "asset": "/bistro/refined-dishes/s10.png"
+    },
+    {
+      "code": "P1",
+      "name": "Amatriciana",
+      "ingredients": "Spaghetti, marinara sauce, smoked bacon, roasted cherry tomatoes, garlic, chili and Parmesan.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-8be0f241-2839-4204-b4a8-3e9ad168271c.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Amatriciana. Ingredients and approximate portion: Spaghetti, marinara sauce, smoked bacon, roasted cherry tomatoes, garlic, chili and Parmesan..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/p1.png"
+    },
+    {
+      "code": "P4",
+      "name": "Ketchup with Ground Chicken",
+      "ingredients": "Ground chicken, spaghetti, onion, garlic, tomatoes and ketchup.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-ebe954df-01bd-4161-9de9-914d9d97a152.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Ketchup with Ground Chicken. Ingredients and approximate portion: Ground chicken, spaghetti, onion, garlic, tomatoes and ketchup..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/p4.png"
+    },
+    {
+      "code": "P6",
+      "name": "Dried Chili with Bacon & Shrimp",
+      "ingredients": "Shrimp, bacon, spaghetti, garlic, dried chili and Thai basil.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-30265147-6efa-45f1-82b8-3604574658b0.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Dried Chili with Bacon & Shrimp. Ingredients and approximate portion: Shrimp, bacon, spaghetti, garlic, dried chili and Thai basil..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/p6.png"
+    },
+    {
+      "code": "P5",
+      "name": "Dried Chili with Bacon",
+      "ingredients": "Bacon, spaghetti, garlic, dried chili and Thai basil.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-03dc2831-3a0f-419f-a250-5894688b788f.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Dried Chili with Bacon. Ingredients and approximate portion: Bacon, spaghetti, garlic, dried chili and Thai basil..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/p5.png"
+    },
+    {
+      "code": "M3",
+      "name": "Chicken Leg with Potatoes",
+      "ingredients": "Chicken leg, mashed potatoes, pumpkin, carrot, broccoli, salad and demi-glace.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-60100a56-d999-4d32-9aff-c862922219ca.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Chicken Leg with Potatoes. Ingredients and approximate portion: Chicken leg, mashed potatoes, pumpkin, carrot, broccoli, salad and demi-glace..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/m3.png"
+    },
+    {
+      "code": "M2",
+      "name": "Rice with Chicken and Boiled Vegetables",
+      "ingredients": "200g chicken breast, rice, pumpkin, carrot, broccoli, cherry tomatoes and sauce.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-2c4c9d0e-8746-4010-896d-adabf49e65a3.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Rice with Chicken and Boiled Vegetables. Ingredients and approximate portion: 200g chicken breast, rice, pumpkin, carrot, broccoli, cherry tomatoes and sauce..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/m2.png"
+    },
+    {
+      "code": "M4",
+      "name": "Grilled Salmon with Potatoes",
+      "ingredients": "150g salmon, mashed potatoes, pumpkin, carrot, broccoli, salad and demi-glace.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-cf7fab12-69e3-4e98-87f7-e2ab98e7bbf9.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Grilled Salmon with Potatoes. Ingredients and approximate portion: 150g salmon, mashed potatoes, pumpkin, carrot, broccoli, salad and demi-glace..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/m4.png"
+    },
+    {
+      "code": "M6",
+      "name": "Chicken Pepper and Scrambled Eggs",
+      "ingredients": "200g chicken breast, rice, Thai scrambled eggs and pepper sauce.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-6c22a915-73a1-408d-b048-9a3f50440e7c.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Chicken Pepper and Scrambled Eggs. Ingredients and approximate portion: 200g chicken breast, rice, Thai scrambled eggs and pepper sauce..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/m6.png"
+    },
+    {
+      "code": "M7",
+      "name": "Stir-Fried Chicken Teriyaki",
+      "ingredients": "200g chicken breast, rice, Thai scrambled eggs and Muscle Bistro teriyaki sauce.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-27e3fa60-15d3-4c8f-ad2d-6289c2af675f.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Stir-Fried Chicken Teriyaki. Ingredients and approximate portion: 200g chicken breast, rice, Thai scrambled eggs and Muscle Bistro teriyaki sauce..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/m7.png"
+    },
+    {
+      "code": "M9",
+      "name": "Stir-Fried Ground Beef with Pepper Sauce",
+      "ingredients": "150g ground beef, rice, Thai scrambled eggs and pepper sauce.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-9db37b0a-3dfe-466d-9508-561959c06458.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Stir-Fried Ground Beef with Pepper Sauce. Ingredients and approximate portion: 150g ground beef, rice, Thai scrambled eggs and pepper sauce..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/m9.png"
+    },
+    {
+      "code": "M11",
+      "name": "Spicy Ground Chicken Salad",
+      "ingredients": "200g ground chicken, rice, Thai scrambled eggs, roasted rice powder, chili flakes, shallots, spring onion and coriander.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-cb0304c9-1b42-4df7-a706-1ec7da162f8a.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Spicy Ground Chicken Salad. Ingredients and approximate portion: 200g ground chicken, rice, Thai scrambled eggs, roasted rice powder, chili flakes, shallots, spring onion and coriander..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/m11.png"
+    },
+    {
+      "code": "M10",
+      "name": "Stir-Fried Ground Chicken with Pepper Sauce",
+      "ingredients": "200g ground chicken, rice, Thai scrambled eggs and pepper sauce.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-3bc2c290-388e-4268-9cfb-d7ec5614ea36.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Stir-Fried Ground Chicken with Pepper Sauce. Ingredients and approximate portion: 200g ground chicken, rice, Thai scrambled eggs and pepper sauce..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/m10.png"
+    },
+    {
+      "code": "M12",
+      "name": "Stir-Fried Ground Beef with Chili",
+      "ingredients": "150g ground beef, rice, Thai scrambled eggs and chili.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-84874e44-d6e7-4a26-be96-0cd93514b4cc.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Stir-Fried Ground Beef with Chili. Ingredients and approximate portion: 150g ground beef, rice, Thai scrambled eggs and chili..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/m12.png"
+    },
+    {
+      "code": "PO2",
+      "name": "Chicken Poke Bowl",
+      "ingredients": "200g chicken breast, rice, radish, cherry tomatoes, Japanese cucumber, carrot and edamame.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-eed78787-f07e-496a-a593-fbc954c831bd.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Chicken Poke Bowl. Ingredients and approximate portion: 200g chicken breast, rice, radish, cherry tomatoes, Japanese cucumber, carrot and edamame..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/po2.png"
+    },
+    {
+      "code": "PO3",
+      "name": "Shrimp Poke Bowl",
+      "ingredients": "100g shrimp, rice, radish, cherry tomatoes, Japanese cucumber, carrot, edamame and mango.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-0251f89e-5b7f-4452-b4c6-69d063c7d1ba.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Shrimp Poke Bowl. Ingredients and approximate portion: 100g shrimp, rice, radish, cherry tomatoes, Japanese cucumber, carrot, edamame and mango..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/po3.png"
+    },
+    {
+      "code": "PO5",
+      "name": "Spicy Tuna Poke Bowl",
+      "ingredients": "150g canned tuna mayo, rice, Japanese cucumber, corn, carrot, edamame, cherry tomatoes and avocado.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-5c652905-9ca6-455d-8875-babdf9430ef9.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Spicy Tuna Poke Bowl. Ingredients and approximate portion: 150g canned tuna mayo, rice, Japanese cucumber, corn, carrot, edamame, cherry tomatoes and avocado..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/po5.png"
+    },
+    {
+      "code": "BU2",
+      "name": "Chicken Burrito",
+      "ingredients": "150g chicken breast, two 8-inch tortillas, mixed salad, carrot, cherry tomatoes and sauce.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-96226fae-cf74-4e2d-a532-85ae69a49bf9.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Chicken Burrito. Ingredients and approximate portion: 150g chicken breast, two 8-inch tortillas, mixed salad, carrot, cherry tomatoes and sauce..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/bu2.png"
+    },
+    {
+      "code": "BU3",
+      "name": "Tuna Burrito",
+      "ingredients": "125g canned tuna, two 8-inch tortillas, mixed salad, carrot, cherry tomatoes and sauce.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-1c76df8e-f866-46d8-aa3e-759fe489919b.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Tuna Burrito. Ingredients and approximate portion: 125g canned tuna, two 8-inch tortillas, mixed salad, carrot, cherry tomatoes and sauce..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/bu3.png"
+    },
+    {
+      "code": "BU4",
+      "name": "Spicy Ground Beef Burrito",
+      "ingredients": "150g ground beef, two 8-inch tortillas, onion, garlic, cumin, paprika, mixed salad and ketchup.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-1482f653-214b-492d-bdd2-e1cbd96c7128.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Spicy Ground Beef Burrito. Ingredients and approximate portion: 150g ground beef, two 8-inch tortillas, onion, garlic, cumin, paprika, mixed salad and ketchup..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/bu4.png"
+    },
+    {
+      "code": "BU6",
+      "name": "Seabass and Eggs Burrito",
+      "ingredients": "150g seabass, one 12-inch tortilla, eggs, mixed salad, carrot, cherry tomatoes and sauce.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-97d023b3-0e70-4c81-aa8e-baebc38486bd.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Seabass and Eggs Burrito. Ingredients and approximate portion: 150g seabass, one 12-inch tortilla, eggs, mixed salad, carrot, cherry tomatoes and sauce..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "copied": true,
+      "asset": "/bistro/refined-dishes/bu6.png"
+    },
+    {
+      "code": "BU5",
+      "name": "Shrimp Burrito",
+      "ingredients": "100g shrimp, two 8-inch tortillas, mixed salad, carrot, cherry tomatoes and sauce.",
+      "assumption": "",
+      "generatedPath": "/Users/petakirikiri/Coding/SuccessGym/generated_images/exec-30e0f6d6-742a-4b27-b254-773d6bac3bce.png",
+      "prompt": "Single square professional photorealistic restaurant catalogue photograph for Muscle Bistro: Shrimp Burrito. Ingredients and approximate portion: 100g shrimp, two 8-inch tortillas, mixed salad, carrot, cherry tomatoes and sauce..   Show only this one complete meal, no extra sides or garnish beyond listed ingredients. Normal practical restaurant portions. Grey stoneware plate for plated dishes, grey bowl for soup/salad/pasta, kraft bowl for poke. Burritos show tortilla wraps cut to reveal filling. Soft neutral daylight, realistic natural textures, near overhead three-quarter camera angle, white seamless background and soft contact shadow. CRITICAL full plate/bowl and ALL rim edges visible, centered, occupies NO MORE THAN 72 percent of canvas width AND height, leaving generous 14 percent pure white margins on every edge. No cropped plates or food. No text labels numbers logos cutlery props. No collage. This is an illustrative menu concept, not an actual serving photograph.",
+      "asset": "/bistro/refined-dishes/bu5.png"
+    }
+  ]
+}

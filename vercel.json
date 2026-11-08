@@ -1,6 +1,28 @@
 {
   "rewrites": [
-    { "source": "/coaches", "destination": "/index.html" },
-    { "source": "/coaches/", "destination": "/index.html" }
+    {
+      "source": "/musclebistro",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/musclebistro/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/bistro",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/bistro/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/coaches",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/coaches/",
+      "destination": "/index.html"
+    }
   ]
 }

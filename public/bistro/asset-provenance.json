@@ -1,0 +1,12 @@
+{
+  "ingredients-editorial.png": {
+    "type": "AI-generated editorial ingredient still life; not a photograph of an actual menu item",
+    "tool": "Built-in image generation",
+    "prompt": "Photorealistic editorial still life of leafy greens, avocado, cherry tomatoes, cucumber, dry quinoa and lime on bright white plaster. Asymmetric landscape composition, soft morning sunlight, natural textures, restrained sage and fresh produce colours. No people, prepared meals, text, logos or packaging."
+  },
+  "menu-images": {
+    "source": "/owner-demo/menu-dishes/",
+    "note": "Existing project food photographs retained without AI alteration. Original small menu crops; higher-resolution originals would improve quality."
+  },
+  "design-references": ["https://www.sweetgreen.com/", "https://daily-harvest.com/"]
+}

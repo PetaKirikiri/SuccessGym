@@ -4,6 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#070707" />
+  <script>if (/^\/(?:bistro|musclebistro)\/?$/.test(location.pathname) || new URLSearchParams(location.search).has('bistro') || new URLSearchParams(location.search).get('menu') === 'builder') document.documentElement.dataset.bistroLoading='true';</script>
+  <style>html[data-bistro-loading] body{visibility:hidden;background:white!important}html[data-bistro-loading]{background:white}</style>
+  <link rel="stylesheet" href="/meals.css" />
   <title>Success Gym Samui — Owner Concept</title>
   <style>
     :root { font-family: Inter, Arial, sans-serif; color: #fff; background: #070707; font-synthesis: none; }
@@ -282,8 +285,11 @@
     <section class="section alt page-view" data-page="food"><div class="wrap">
       <div class="food-menu-switch" aria-label="Choose a menu">
         <button type="button" data-food-menu="meals" aria-pressed="true">Food</button>
+        <a href="/musclebistro" style="padding:12px 16px;color:inherit;border:1px solid #333;border-radius:8px">Muscle Bistro ↗</a>
         <button type="button" data-food-menu="cafe" aria-pressed="false">Coffee &amp; Drinks</button>
       </div>
+      <success-meal-builder hidden></success-meal-builder>
+      <script type="module" src="/meal-builder.js"></script>
       <section class="digital-menu" id="food" aria-label="Muscle Bistro menu">
         <details class="menu-category" open><summary>Breakfast</summary><div class="menu-items">
           <div class="menu-item"><strong><span class="code">B1</span>Granola Cup</strong><span class="price">฿180</span><small>Seasonal fresh fruit, yogurt and homemade granola.</small></div>
@@ -357,6 +363,7 @@
   </main>
   <footer><div class="wrap">Private owner concept · Success Gym Samui</div></footer>
   <script type="module" src="/owner-demo/cafe.js"></script>
+  <script type="module" src="/meals.js"></script>
   <style>
     .contact-details { margin-bottom:32px; }
     .contact-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
@@ -372,10 +379,12 @@
     @media(max-width:600px) { .contact-grid { grid-template-columns:1fr; } }
     success-cafe-menu { display:block; }
     [data-page="food"] [hidden] { display:none !important; }
-    .food-menu-switch { display:flex; gap:10px; margin-bottom:24px; }
-    .food-menu-switch button { border:1px solid #333; border-radius:10px; padding:12px 22px; background:#111; color:#bbb; font:inherit; font-weight:800; cursor:pointer; }
+    .food-menu-switch { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:18px; }
+    .food-menu-switch button { border:1px solid #333; border-radius:8px; min-height:44px; padding:8px 14px; background:#111; color:#bbb; font:inherit; font-size:13px; font-weight:700; cursor:pointer; }
     .food-menu-switch button[aria-pressed="true"] { background:#ef4444; border-color:#ef4444; color:#fff; }
     .food-menu-switch button:focus-visible { outline:2px solid #fff; outline-offset:3px; }
+    .builder-only .nav,.builder-only footer,.builder-only .food-menu-switch { display:none!important; }
+    .builder-only [data-page="food"] { padding-top:32px; padding-bottom:32px; }
     .cafe-heading { margin-bottom:18px; }
     .cafe-photo-gallery { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin-bottom:28px; }
     .cafe-photo { position:relative; aspect-ratio:1; overflow:hidden; border-radius:24px; background:#151515; }
@@ -412,12 +421,18 @@
     document.querySelectorAll('[data-food-menu]').forEach((button) => {
       button.addEventListener('click', () => {
         const cafe = button.dataset.foodMenu === 'cafe';
-        document.querySelector('#food').hidden = cafe;
+        const builder = button.dataset.foodMenu === 'builder';
+        document.querySelector('success-meal-builder').hidden = !builder;
+        document.querySelector('#food').hidden = cafe || builder;
         document.querySelector('success-cafe-menu').hidden = !cafe;
-        document.querySelector('.meal-plan').hidden = cafe;
+        document.querySelector('.meal-plan').hidden = cafe || builder;
         document.querySelectorAll('[data-food-menu]').forEach((item) => item.setAttribute('aria-pressed', String(item === button)));
       });
     });
+
+    if (/^\/(?:bistro|musclebistro)\/?$/.test(location.pathname) || new URLSearchParams(location.search).has('bistro') || new URLSearchParams(location.search).get('menu') === 'builder') {
+      import('/bistro/site.js').finally(() => delete document.documentElement.dataset.bistroLoading);
+    }
 
     // Individual dish photography will be added here once the original source
     // photos are supplied. Flattened printed-menu composites do not produce

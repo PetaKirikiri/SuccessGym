@@ -1,0 +1,96 @@
+{
+  "method": "Built-in image generation, reference-image edits",
+  "status": "18 reference-image edits used in local standalone Bistro; originals preserved; not deployed",
+  "assets": [
+    {
+      "file": "m1-chicken.png",
+      "source": "../../owner-demo/menu-dishes/m1-chicken-salad.jpg"
+    },
+    {
+      "file": "m5-beef.png",
+      "source": "../../owner-demo/menu-dishes/m5-rice-beef.jpg"
+    },
+    {
+      "file": "po4-salmon.png",
+      "source": "../../owner-demo/menu-dishes/po4-salmon-poke.jpg"
+    },
+    {
+      "file": "tofu-salad.png",
+      "source": "../../owner-demo/menu-dishes/tofu-salad.jpg"
+    },
+    {
+      "file": "carbonara.png",
+      "source": "../../owner-demo/menu-dishes/carbonara.jpg"
+    },
+    {
+      "file": "bu1-tofu-burrito.png",
+      "source": "../../owner-demo/menu-dishes/bu1-tofu-burrito.jpg"
+    },
+    {
+      "file": "protein-pancake.png",
+      "source": "../../owner-demo/menu-dishes/protein-pancake.jpg"
+    },
+    {
+      "file": "salmon-salad.png",
+      "source": "../../owner-demo/menu-dishes/salmon-salad.jpg"
+    },
+    {
+      "file": "chicken-teriyaki.png",
+      "source": "../../owner-demo/menu-dishes/chicken-teriyaki.jpg"
+    },
+    {
+      "file": "steak-eggs.png",
+      "source": "../../owner-demo/menu-dishes/steak-eggs.jpg"
+    },
+    {
+      "file": "m8-shrimp-chili.png",
+      "source": "../../owner-demo/menu-dishes/m8-shrimp-chili.jpg"
+    },
+    {
+      "file": "pad-kra-pow.png",
+      "source": "../../owner-demo/menu-dishes/pad-kra-pow.jpg"
+    },
+    {
+      "file": "granola-cup.png",
+      "source": "../../owner-demo/menu-dishes/granola-cup.jpg"
+    },
+    {
+      "file": "cashew-chicken.png",
+      "source": "../../owner-demo/menu-dishes/cashew-chicken.jpg"
+    },
+    {
+      "file": "tom-yum.png",
+      "source": "../../owner-demo/menu-dishes/tom-yum.jpg"
+    },
+    {
+      "file": "green-curry.png",
+      "source": "../../owner-demo/menu-dishes/green-curry.jpg"
+    },
+    {
+      "file": "quinoa-salad.png",
+      "source": "../../owner-demo/menu-dishes/quinoa-salad.jpg"
+    },
+    {
+      "file": "po1-tofu-poke.png",
+      "source": "../../owner-demo/menu-dishes/po1-tofu-poke.jpg"
+    }
+  ],
+  "promptSet": {
+    "common": "Edit the exact menu photograph into a professional restaurant catalogue photograph. Preserve the same dish, approximate quantities, ingredient arrangements, plate or bowl and camera angle. No extra meat, ingredients, garnish or props. Correct cast, brighten with soft neutral daylight, reduce print/noise artifacts and improve natural texture. Remove printed menu fragments and unrelated plates. Full centered dish on seamless white with subtle contact shadow. Square image, faithful restoration rather than redesigned dish.",
+    "m1": "Chicken slice arrangement and doneness, rice upper left, salad upper right, central dark sauce in white cup, grey plate.",
+    "m5": "Pink sliced beef upper left, rice upper right, asparagus lower center, brown sauce in white pouring cup, pale dark-rim plate.",
+    "po4": "Single cooked salmon across center, carrot left, dark quinoa lower left, sesame avocado lower right, cucumber above salmon, chopped tomatoes upper right, brown kraft bowl. No extra sauce."
+  },
+  "reviewNote": "AI reconstruction retains the dish concepts and layouts but changes some fine food textures and details. Not a pixel-faithful photographic correction. Review against actual servings before publication.",
+  "framingCorrection": {
+    "date": "2026-11-08",
+    "method": "Reference-image edits using built-in image generation; complete plate rims and white margins",
+    "files": {
+      "m1-chicken": "exec-4dc6a7c7-5b93-49ad-9d68-b79d82d0da3e.png",
+      "protein-pancake": "exec-91cb61a7-72c3-4542-a2e6-10c6eb482c8b.png",
+      "salmon-salad": "exec-3b5e34b9-c43e-47eb-a937-fec05138a937.png"
+    },
+    "originals": "generated_images/pre-framing-fix",
+    "audit": "All 18 refined dish images visually checked; remaining 15 have complete plate/bowl/cup outlines."
+  }
+}

@@ -1,0 +1,17 @@
+html.bistro-surface body{background:#fff!important;color:#294637!important}
+.bistro-surface .bistro .builder-navigation button:nth-child(1){--step-color:#f23846;--step-wash:#fff1f2}
+.bistro-surface .bistro .builder-navigation button:nth-child(2){--step-color:#3578e5;--step-wash:#f0f6ff}
+.bistro-surface .bistro .builder-navigation button:nth-child(3){--step-color:#16b85b;--step-wash:#eff9f0}
+.bistro-surface .bistro .builder-navigation button:nth-child(-n+3){color:var(--step-color)!important;background:var(--step-wash)!important;border-color:var(--step-color)!important}
+.bistro-surface .bistro .builder-navigation button[aria-current=step]{background:var(--step-color)!important;color:white!important;box-shadow:0 0 0 3px var(--step-wash)!important}
+.bistro-surface .bistro{max-width:1120px;padding-top:32px}
+.bistro-surface .builder-navigation{max-width:none;padding:14px 0 24px;border-bottom:1px solid #edf1e9;margin-bottom:32px}
+.bistro-surface .bistro .builder-navigation button{border-radius:50%;width:50px;height:50px;color:#70846c;background:#fafcf8;border-color:#e7eddf;transition:background .2s,box-shadow .2s}
+.bistro-surface .bistro .builder-navigation [aria-current=step]{background:#2e5942;color:#fff;border-color:#2e5942;box-shadow:0 5px 16px #2e59421a}
+.bistro-surface .bistro .builder-navigation .personalise-toggle{background:white;border-style:solid}
+.bistro-surface .bistro .question{max-width:640px}
+.bistro-surface .bistro input,.bistro-surface .bistro select{background:#fcfdfa;border-color:#e2eadc;border-radius:16px;color:#2e4939}
+.bistro-surface .bistro .actions button{background:#2e5942}
+.bistro-surface .bistro .actions button.secondary{background:transparent;color:#67805c}
+.bistro-surface .bistro .goal-card,.bistro-surface .bistro .activity-cards button{box-shadow:0 4px 18px #304d3510}
+@media(max-width:600px){.bistro-surface .bistro{padding:16px}.bistro-surface .builder-navigation{margin-bottom:20px;padding-top:0}}

@@ -1,0 +1,92 @@
+:host{color:#294637!important}
+.layout{gap:32px!important;align-items:start!important}
+.layout>form{margin:0;min-width:0}
+fieldset[data-stage]{padding-top:0!important;border-top:0!important}
+fieldset{--accent:#16b85b!important;--wash:#eff9f0!important}
+fieldset[data-stage=protein]{--accent:#f23846!important;--wash:#fff1f2!important}
+fieldset[data-stage=base]{--accent:#3578e5!important;--wash:#f0f6ff!important}
+.tile{background:white!important;border:1px solid #e2e9dc!important;border-radius:18px!important;min-height:82px!important;justify-content:flex-start!important;box-shadow:0 3px 12px #32462b05;transition:background .2s,border-color .2s,box-shadow .2s!important}
+.ingredient-name{position:static!important;width:auto!important;height:auto!important;overflow:visible!important;clip-path:none!important;flex:1;min-width:0;font-size:13px;line-height:1.35;overflow-wrap:anywhere;color:#34483b}
+.ingredient-icon{color:var(--accent)!important;opacity:1!important;flex:0 0 40px!important}
+.ingredient-icon svg{width:40px!important;height:40px!important;stroke-width:1.7!important}
+.option:hover .tile{background:var(--wash)!important;border-color:var(--accent)!important;box-shadow:0 5px 18px #32462b0b}
+.option input:checked+.tile{background:var(--wash)!important;border-color:var(--accent)!important;box-shadow:inset 0 0 0 1px var(--accent)}
+.selection-mark{color:var(--accent)!important}
+aside{background:#fff!important;border:1px solid #e8ece8!important;border-radius:24px!important;padding:18px!important;position:sticky!important;top:20px!important;margin:0!important;align-self:start;overflow:hidden!important}
+.demo-note{margin:0 0 12px!important}
+.macro-chart{margin:0 auto!important}
+aside:after{display:none}
+.macro-chart .slice{stroke:#fff!important;stroke-width:3!important}
+.macro-chart>svg>circle{fill:#f3f5f3!important}
+.macro-chart text{fill:#172b35!important}
+.macro-chart .watermark path{stroke:#172b35!important}
+.demo-note,.demo-note strong{color:#24392c!important}
+.portion output{color:var(--accent)!important}
+.meal-step-actions button,.fit-meal{background:#2e5942!important;border-radius:50%!important}
+.portion input{accent-color:var(--accent)!important}
+@media(max-width:850px){.layout{gap:22px!important}aside{padding:12px!important;border-radius:20px!important;top:0!important;z-index:5;box-shadow:0 4px 16px #24392c0d;display:flex!important;flex-direction:column}.macro-chart{max-width:150px!important}.demo-note{margin-bottom:4px!important}aside:after{display:none}.tile{min-height:68px!important}}
+
+/* Ingredient artwork shares the charcoal interface colour. */
+.ingredient-icon{color:var(--accent)!important}
+.ingredient-name{color:#24392c;font-weight:600}
+
+/* One colour per step; labels sit beneath the ingredient artwork. */
+.tile{flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:10px!important;padding:14px 24px!important;text-align:center;min-height:108px!important}
+.ingredient-icon{flex:0 0 auto!important}
+.ingredient-name{flex:0 0 auto!important;text-align:center;font-size:12px;line-height:1.3}
+
+
+/* Controls first; chart followed by its calorie total. */
+fieldset>.portion{margin:0 2px 20px!important;min-height:36px}
+aside .macro-chart{margin:0 auto!important}
+aside .demo-note{margin:16px 0 20px!important}
+
+/* Named topping groups replace the unexplained extras divider. */
+.ingredient-group{margin:0 0 28px}
+.ingredient-group:last-child{margin-bottom:0}
+.ingredient-group-heading{margin:0 0 12px;font-size:15px;font-weight:650;line-height:1.3;color:#24392c;letter-spacing:0}
+.ingredient-group .options{margin:0;padding:0;border:0}
+
+.recipe-oil{display:flex!important;align-items:center;gap:12px;margin:12px 0!important;min-height:44px}
+.recipe-oil>svg{flex:0 0 22px;margin:0!important}
+.recipe-oil .portion{flex:1;min-width:0;margin:0!important}
+.recipe-oil input{display:block!important;visibility:visible!important;opacity:1!important;accent-color:#16b85b}
+.recipe-oil output{color:#24392c!important}
+
+/* Charcoal artwork with one green interaction accent. */
+:host{color:#202725!important}
+fieldset,fieldset[data-stage]{--accent:#159957!important;--wash:#f0faf4!important}
+.layout{grid-template-columns:minmax(0,1fr) 300px!important;gap:28px!important}
+.tile{min-height:92px!important;padding:12px 20px!important;border-radius:12px!important;border-color:#e2e5e3!important;box-shadow:none!important;gap:8px!important}
+.ingredient-icon{color:#202725!important}
+.ingredient-icon svg{width:36px!important;height:36px!important;stroke-width:2!important}
+.ingredient-name{color:#202725!important;font-size:12px!important}
+.option input:checked+.tile{border-color:#159957!important;background:#f0faf4!important;box-shadow:inset 0 0 0 1px #159957!important}
+.selection-mark{color:#159957!important}
+aside{padding:18px!important;border-radius:18px!important;min-height:0!important;height:auto!important;gap:0!important}
+aside .macro-chart{width:100%!important;max-width:210px!important;margin:0 auto!important}
+aside .demo-note{margin:8px 0 20px!important;color:#202725!important}
+aside .demo-note strong{font-size:32px!important;color:#202725!important}
+.meal-additions{width:100%;border-top:1px solid #e2e5e3;padding-top:8px}
+.meal-additions .recipe-oil,.addition-row{display:grid!important;grid-template-columns:64px minmax(0,1fr);align-items:center;gap:12px;margin:8px 0!important;min-height:40px}
+.meal-additions .addition-name{display:block!important;font-size:12px;color:#202725}
+.meal-additions .portion{margin:0!important;gap:8px;min-width:0}
+.meal-additions input{min-width:0;width:100%;accent-color:#159957!important}
+.meal-additions output{min-width:36px!important;font-size:12px!important;color:#202725!important}
+aside #reset{position:static!important;align-self:flex-end;margin:12px 0 0!important;color:#59635d!important}
+@media(max-width:850px){.layout{display:flex!important;flex-direction:column!important}.layout>form{width:100%}aside{width:100%!important;position:static!important;order:0!important}.macro-chart{max-width:180px!important}}
+
+.ingredient-group-heading{display:block;font-size:13px;font-weight:500;color:#59635d;margin:0 0 12px}
+.ingredient-group-heading::before{content:none}
+.portion input::-webkit-slider-runnable-track{background:#159957!important;opacity:.35!important}
+.portion input::-webkit-slider-thumb{background:#159957!important;box-shadow:0 0 0 1px #159957!important}
+.portion input::-moz-range-track{background:#159957!important}
+.portion input::-moz-range-thumb{background:#159957!important}
+.topping-slider-identity,.topping-slider-identity span{color:#283d31!important;font-weight:600;opacity:1!important}
+
+/* Generated outline icons, addressed on four-by-four sheets. */
+.generated-ingredient{display:block;width:52px;height:52px;flex:0 0 52px;background-repeat:no-repeat;background-size:400% 400%;mix-blend-mode:multiply}
+.ingredient-icon:has(.generated-ingredient){width:52px!important;height:52px!important;flex:0 0 auto!important}
+.meal-additions .addition-name{display:flex!important;align-items:center;gap:5px}
+.addition-name .generated-ingredient{width:24px;height:24px;flex-basis:24px}
+.meal-additions .recipe-oil,.addition-row{grid-template-columns:85px minmax(0,1fr)}
