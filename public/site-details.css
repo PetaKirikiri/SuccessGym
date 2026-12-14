@@ -1,0 +1,171 @@
+/* Memberships, bilingual information, visiting and shared navigation. */
+.site-symbols { position: absolute; width: 0; height: 0; overflow: hidden; pointer-events: none; }
+.nav-link[aria-current="page"]:hover { background: linear-gradient(135deg,#f3424b,#bb1e28); }
+.nav-toggle { transition: border-color .2s,box-shadow .2s; }
+.nav-toggle[aria-expanded="true"] { border-color: #ed343b90; box-shadow: 0 0 24px #ed343b16; }
+.nav-link:focus-visible,.nav-toggle:focus-visible { outline: 2px solid #ff8d93; outline-offset: 4px; }
+
+/* Passes and longer memberships have separate, aligned reading areas. */
+[data-page="prices"] .price-grid { grid-template-columns: minmax(0,1.45fr) minmax(0,1fr); align-items: start; gap: 28px; }
+[data-page="prices"] .price-panel { padding: 32px; border-radius: 14px; }
+.price-panel-heading { display: flex; align-items: center; gap: 16px; padding-bottom: 24px; border-bottom: 1px solid #ffffff12; }
+.price-panel-heading img { width: 32px; height: 32px; flex: none; filter: brightness(0) saturate(100%) invert(35%) sepia(88%) saturate(2697%) hue-rotate(336deg) brightness(98%) contrast(90%); }
+[data-page="prices"] .price-panel-heading h3 { margin: 0; font-size: clamp(25px,2.5vw,32px); line-height: 1.05; }
+.membership-passes { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; margin: 24px 0; }
+.membership-pass { display: flex; flex-direction: column; justify-content: space-between; min-height: 136px; gap: 18px; padding: 20px; border: 1px solid #ed343b30; border-radius: 8px; background: linear-gradient(145deg,#ed343b0c,#08080890); box-shadow: inset 0 1px #ffffff06; transition: border-color .2s,background .2s; }
+.membership-pass strong { font-size: 14px; font-weight: 600; line-height: 1.3; }
+.membership-pass small,.membership-row small { display: block; margin-top: 5px; color: #a5a2a7; font-size: 12px; font-weight: 400; line-height: 1.4; }
+.membership-pass > span { font-family: var(--gym-display); font-size: 44px; line-height: 1; color: #fff; letter-spacing: -.01em; }
+[data-page="prices"] .membership-row { min-height: 72px; padding-block: 12px; border-color: #ffffff10; }
+[data-page="prices"] .membership-row strong { font-size: 15px; font-weight: 500; line-height: 1.35; }
+[data-page="prices"] .membership-row > span { font-family: var(--gym-display); font-size: 34px; line-height: 1; font-weight: 700; letter-spacing: 0; white-space: nowrap; }
+[data-page="prices"] .price-panel.membership-youth { position: sticky; top: 108px; }
+.membership-youth .membership-note { padding: 16px; margin-top: 24px; border: 1px solid #ed343b25; border-radius: 6px; background: #ed343b07; color: #dbb7ba; font-size: 12px; }
+.membership-youth .membership-note strong { font-weight: 500; }
+.membership-contact { display: flex; flex-direction: column; align-items: stretch; gap: 24px; margin-top: 28px; }
+.membership-contact .gym-button { justify-content: space-between; }
+.membership-contact .text-link { align-self: center; font-size: 13px; }
+.membership-terms { display: flex; justify-content: space-between; align-items: start; gap: 40px; margin-top: 28px; padding-top: 24px; border-top: 1px solid #ffffff12; }
+.membership-terms .membership-note { max-width: 680px; margin: 0; color: #96939a; font-size: 12px; line-height: 1.7; }
+.membership-terms > a { flex: none; font-size: 14px; color: #eee; padding-block: 4px; }
+.membership-terms > a span { padding-left: 12px; color: #ff6871; }
+
+/* English and Thai remain equal sibling columns, including open answers. */
+[data-page="faq"] > .wrap { max-width: 1120px; }
+[data-page="faq"] > .wrap > h2 { max-width: 800px; margin-bottom: 48px; }
+[data-page="faq"] .faq-group { --faq-gutter: 64px; margin-bottom: 48px; }
+[data-page="faq"] .faq-group h3 { min-height: 78px; border: 1px solid #ed343b26; border-radius: 10px; background: linear-gradient(110deg,#281216,#110e10); padding-block: 20px; font-size: 18px; line-height: 1.45; font-weight: 650; box-shadow: inset 0 1px #ed343b22; }
+[data-page="faq"] .faq-topic-icon { width: 26px; left: 18px; filter: brightness(0) saturate(100%) invert(35%) sepia(88%) saturate(2697%) hue-rotate(336deg) brightness(98%) contrast(90%); }
+[data-page="faq"] .faq-languages { padding-block: 18px 10px; font-size: 11px; letter-spacing: .06em; color: #a9a5ac; }
+[data-page="faq"] .faq-item { margin-bottom: 10px; border-radius: 9px; border-color: #ffffff14; background: linear-gradient(110deg,#181719,#101011); }
+[data-page="faq"] .faq-item summary { min-height: 66px; align-items: center; padding-block: 20px; line-height: 1.5; font-size: 15px; font-weight: 600; border-radius: 8px; }
+[data-page="faq"] .faq-item summary::before { top: 22px; width: 21px; height: 21px; border-radius: 5px; border-color: #ff788340; color: #ff969d; transition: border-color .2s,box-shadow .2s; }
+[data-page="faq"] .faq-item[open] { border-color: #ed343b55; box-shadow: 0 10px 32px #0003; }
+[data-page="faq"] .faq-item[open] summary { background: #ed343b07; }
+[data-page="faq"] .faq-item[open] summary::before { border-color: #ed343b90; box-shadow: 0 0 16px #ed343b1a; }
+[data-page="faq"] .faq-answer { padding-block: 24px; border-color: #ffffff0c; border-radius: 0 0 8px 8px; background: #08080845; color: #c2bfc6; line-height: 1.75; font-size: 14px; }
+[data-page="faq"] .faq-answer [lang="th"] { color: #e5a6ae; }
+[data-page="faq"] .faq-links { margin-top: 16px; }
+[data-page="faq"] .faq-links a { display: inline-flex; align-items: center; gap: 8px; padding: 9px 12px; border-radius: 5px; border: 1px solid #ed343b35; color: #ffb3ba; background: #ed343b08; font-size: 12px; line-height: 1.5; font-weight: 600; text-decoration: none; transition: background .2s,border-color .2s; }
+[data-page="faq"] .faq-links a:hover { background: #ed343b20; border-color: #ed343b90; }
+
+/* Contact details and the actual map form one visit-planning surface. */
+.contact-hub { display: grid; grid-template-columns: minmax(0,1.08fr) minmax(0,1fr); gap: 28px; margin-top: 36px; align-items: start; }
+.contact-connect { min-width: 0; }
+[data-page="contact"] .contact-grid { margin: 0; gap: 14px; }
+[data-page="contact"] .contact-card { padding: 24px; border-radius: 10px; min-width: 0; }
+.contact-phone,.contact-email { grid-column: 1 / -1; }
+.contact-card-heading { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; }
+.contact-icon { width: 22px; height: 22px; flex: 0 0 22px; fill: none; stroke: #ff6972; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(0 0 8px #ed343b20); }
+[data-page="contact"] .contact-card-heading h3 { margin: 0; font-size: 12px; font-weight: 600; color: #b2aeb6; letter-spacing: .045em; line-height: 1.4; text-transform: uppercase; }
+[data-page="contact"] .contact-phone p { font-family: var(--gym-display); font-size: clamp(32px,3.2vw,44px); line-height: 1; letter-spacing: .01em; }
+[data-page="contact"] .contact-value { font-size: 16px; line-height: 1.6; font-weight: 500; }
+[data-page="contact"] .contact-actions { gap: 8px; margin-top: 24px; }
+[data-page="contact"] .contact-actions a { display: inline-flex; justify-content: center; align-items: center; min-height: 44px; padding: 10px 16px; border-radius: 6px; border-color: #ffffff22; background: #08080870; font-size: 13px; font-weight: 600; transition: background .2s,border-color .2s,box-shadow .2s; }
+[data-page="contact"] .contact-actions a:first-child { border-color: #ed343b55; background: #ed343b14; }
+[data-page="contact"] .contact-actions a:hover { background: #ed343b2b; border-color: #ed343b90; box-shadow: 0 0 20px #ed343b12; }
+[data-page="contact"] .contact-community { margin-top: 14px; padding: 24px; border-radius: 10px; }
+[data-page="contact"] .contact-community h3 { font-family: var(--gym-display); font-size: 24px; font-weight: 700; letter-spacing: .01em; text-transform: uppercase; color: #f4f4f5; }
+[data-page="contact"] .contact-community .contact-actions { margin-top: 16px; }
+[data-page="contact"] .contact-hub .map-grid { display: flex; flex-direction: column; margin: 0; position: sticky; top: 108px; gap: 0; border-radius: 12px; overflow: hidden; }
+[data-page="contact"] .map { min-height: 370px; height: 370px; width: 100%; border: 0; background: #141414; }
+[data-page="contact"] .map iframe { width: 100%; height: 100%; border: 0; }
+[data-page="contact"] .map-label { border: 1px solid #ed343b50; background: #0c0b0bea; color: #fff; border-radius: 5px; padding: 10px 14px; font-size: 12px; backdrop-filter: blur(12px); }
+[data-page="contact"] .map-copy { padding: 28px; }
+[data-page="contact"] .map-copy h3 { font-family: var(--gym-display); color: #f4f4f5; font-size: 28px; font-weight: 700; letter-spacing: 0; }
+[data-page="contact"] .map-note { margin: 0 0 24px; font-size: 14px; line-height: 1.75; color: #b2aeb6; }
+[data-page="contact"] .map-copy .gym-button { width: 100%; justify-content: space-between; }
+
+/* The same brand finish and routes are available at the end of every page. */
+.site-footer { padding: 54px 0; background: radial-gradient(ellipse at 10% 0,#ed343b0a,transparent 60%),#090809; }
+.site-footer .footer-in { display: grid; grid-template-columns: 1.1fr 1.35fr .7fr; align-items: start; gap: 64px; }
+.footer-brand .brand { font-size: 20px; }
+.footer-brand .mark { width: 44px; height: 50px; }
+.footer-brand p { margin: 16px 0 0; font-size: 13px; color: #89868e; }
+.site-footer .footer-links { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 24px; font-size: 13px; color: #c2bec6; }
+.footer-links a { padding-block: 3px; transition: color .2s; }
+.footer-links a:hover { color: #ff7981; }
+.footer-visit { display: flex; flex-direction: column; align-items: start; gap: 12px; }
+.footer-visit p { margin: 0; font-size: 12px; color: #aaa5af; }
+.footer-visit strong { font-family: var(--gym-display); font-size: 30px; line-height: 1; font-weight: 700; color: #f4f4f5; }
+.footer-visit a { color: #c9c4cd; font-size: 13px; white-space: nowrap; }
+.site-footer :focus-visible { outline: 2px solid #ff8d93; outline-offset: 4px; }
+
+/* Dynamic results remain visible while their entrance is progressively enhanced. */
+.motion-ready [data-reveal="soft"] { opacity: 1; translate: none; transition: none; }
+.motion-ready [data-reveal="soft"].is-revealed:not(.is-focus-revealed) { animation: gym-soft-reveal .45s var(--gym-ease) backwards; }
+@keyframes gym-soft-reveal { from { opacity: .75; translate: 0 8px; } to { opacity: 1; translate: 0 0; } }
+.motion-ready [data-reveal]:focus-within,.motion-ready [data-reveal].is-focus-revealed { animation: none; transition: none; opacity: 1; translate: none; }
+@media (hover:hover) and (pointer:fine) {
+  .membership-pass:hover { border-color: #ed343b70; background: linear-gradient(145deg,#ed343b16,#08080890); }
+}
+@media (max-width:1000px) {
+  [data-page="prices"] .price-panel { padding: 24px; }
+  .contact-hub { gap: 20px; }
+  [data-page="contact"] .contact-card,[data-page="contact"] .contact-community { padding: 20px; }
+  .site-footer .footer-in { gap: 36px; }
+}
+@media (max-width:800px) {
+  .nav-actions { padding: 16px 20px 24px; gap: 10px; background: linear-gradient(140deg,#1a1012,#0b0b0d 60%); box-shadow: 0 24px 45px #0009; border-bottom-color: #ed343b40; }
+  .nav-actions .nav-link { border: 1px solid #ffffff12; gap: 12px; background: #ffffff03; }
+  .nav-actions .nav-link[aria-current="page"] { background: linear-gradient(135deg,#e8323b,#9b1620); }
+  .nav-actions .nav-link img,.nav-actions .nav-link svg,.nav-actions .nav-link .faq-icon { display: block; width: 18px; height: 18px; flex: none; opacity: .9; }
+  .nav-actions .faq-icon { font-size: 18px; line-height: 1; text-align: center; }
+  .hero-actions { display: grid; grid-template-columns: 1fr 1fr; max-width: 390px; gap: 10px; }
+  .hero-actions .gym-button { font-size: 13px; padding-inline: 13px; gap: 10px; }
+  .hero-hours { font-size: 11px; }
+  [data-page="prices"] .price-grid { grid-template-columns: 1fr; gap: 24px; }
+  [data-page="prices"] .price-panel.membership-youth { position: static; }
+  .membership-contact { flex-direction: row; justify-content: space-between; align-items: center; }
+  .membership-contact .gym-button { flex: 1; }
+  .membership-contact .text-link { flex: none; }
+  .membership-terms { flex-direction: column; gap: 16px; }
+  .contact-hub { grid-template-columns: 1fr; }
+  [data-page="contact"] .contact-hub .map-grid { position: static; }
+  [data-page="contact"] .contact-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  [data-page="contact"] .contact-phone p { font-size: 40px; }
+  .site-footer { padding: 40px 0; }
+  .site-footer .footer-in { grid-template-columns: 1fr 1fr; gap: 36px 24px; }
+  .footer-brand { grid-column: 1 / -1; }
+  .footer-visit { justify-self: end; }
+}
+@media (max-width:480px) {
+  [data-page="prices"] .price-panel { padding: 22px 18px; }
+  .price-panel-heading { gap: 12px; padding-bottom: 20px; }
+  .price-panel-heading img { width: 26px; height: 26px; }
+  .membership-passes { gap: 10px; margin-block: 20px; }
+  .membership-pass { padding: 16px; min-height: 126px; }
+  .membership-pass > span { font-size: 40px; }
+  .membership-contact { flex-direction: column; align-items: stretch; }
+  [data-page="faq"] .faq-group { --faq-gutter: 38px; margin-bottom: 36px; }
+  [data-page="faq"] .faq-group h3 { font-size: 14px; padding-block: 16px; min-height: 76px; }
+  [data-page="faq"] .faq-topic-icon { left: 10px; width: 19px; }
+  [data-page="faq"] .faq-languages { font-size: 10px; }
+  [data-page="faq"] .faq-item summary { font-size: 13px; padding-block: 16px; align-items: start; line-height: 1.55; }
+  [data-page="faq"] .faq-item summary::before { width: 18px; height: 18px; top: 18px; }
+  [data-page="faq"] .faq-answer { font-size: 12px; padding-block: 18px; line-height: 1.7; }
+  [data-page="faq"] .faq-links a { padding: 7px 8px; font-size: 11px; }
+  [data-page="faq"] .faq-item summary,[data-page="faq"] .faq-answer,[data-page="faq"] .faq-group h3 { column-gap: 12px; }
+  [data-page="contact"] .contact-value { font-size: 14px; }
+  [data-page="contact"] .contact-card-heading { gap: 10px; }
+  [data-page="contact"] .contact-card-heading h3 { font-size: 10px; letter-spacing: .02em; }
+  [data-page="contact"] .contact-card { padding: 20px 16px; }
+  [data-page="contact"] .contact-icon { width: 20px; height: 20px; flex-basis: 20px; }
+  [data-page="contact"] .contact-phone p { font-size: 36px; }
+  [data-page="contact"] .map-copy { padding: 24px; }
+  [data-page="contact"] .map { height: 310px; min-height: 310px; }
+  [data-page="contact"] .map-copy h3 { font-size: 27px; }
+  .site-footer .footer-in { gap: 30px 16px; }
+  .site-footer .footer-links { grid-template-columns: 1fr; gap: 10px; }
+}
+@media (max-width:360px) {
+  .hero-actions .gym-button { padding-inline: 10px; font-size: 12px; gap: 6px; }
+  [data-page="contact"] .contact-grid { grid-template-columns: 1fr; }
+  .contact-phone,.contact-email { grid-column: auto; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .motion-ready [data-reveal="soft"].is-revealed { animation: none; opacity: 1; translate: none; }
+  .gym-button:hover,.club-link:hover article { transform: none; translate: none; }
+  .gym-button:hover span,.home-links a:hover .service-arrow { transform: none; }
+  .nav *, .site-footer * { transition: none; }
+}

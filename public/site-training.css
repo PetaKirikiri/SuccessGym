@@ -1,0 +1,420 @@
+/* Training pages: portrait, package and destination components share one system. */
+.page-view:is([data-page="coaches"],[data-page="classes"],[data-page="clubs"]) > .wrap > .intro {
+  align-items: end;
+  gap: 40px;
+  padding-bottom: 40px;
+}
+
+/* Coach profiles retain the shared roster, source photos and contact links. */
+#coaches.page-view .coach-grid {
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 28px;
+  margin-top: 44px;
+  align-items: stretch;
+}
+:is(.page-view[data-page="coaches"],.cp-dialog) .cp-card {
+  --coach-pad: 28px;
+  padding: var(--coach-pad);
+  max-width: none;
+  overflow: hidden;
+  border: 1px solid #ffffff20;
+  border-radius: 18px;
+  background: linear-gradient(155deg,#231115 0,#151315 28%,#101011 65%);
+  box-shadow: 0 20px 50px #0004,inset 0 1px #ffffff0d;
+}
+.page-view[data-page="coaches"] .cp-card::before {
+  inset: 0 0 auto;
+  height: 3px;
+  background: linear-gradient(90deg,#9e1520,#ff5b64 45%,#ff5b6400);
+}
+:is(.page-view[data-page="coaches"],.cp-dialog) .cp-heading {
+  position: relative;
+  grid-template-columns: 136px minmax(0,1fr);
+  gap: 24px;
+  align-items: center;
+  margin: 0 0 28px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid #ffffff12;
+}
+:is(.page-view[data-page="coaches"],.cp-dialog) .cp-heading > .cp-photo {
+  border: 1px solid #ff65704d;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px #0005,0 0 30px #ed343b0d;
+  background: #080808;
+}
+:is(.page-view[data-page="coaches"],.cp-dialog) .cp-role {
+  font-size: 11px;
+  line-height: 1.55;
+  font-weight: 700;
+  letter-spacing: .09em;
+  color: #fb858c;
+}
+:is(.page-view[data-page="coaches"],.cp-dialog) .cp-role-long { font-size: 10px; letter-spacing: .04em; }
+:is(.page-view[data-page="coaches"],.cp-dialog) .cp-title h3 {
+  margin-top: 9px;
+  font-family: var(--gym-display);
+  font-size: clamp(34px,7.8cqw,48px);
+  font-weight: 700;
+  line-height: .98;
+  letter-spacing: -.01em;
+  text-transform: uppercase;
+  color: #fff;
+  overflow-wrap: anywhere;
+}
+:is(.page-view[data-page="coaches"],.cp-dialog) .cp-languages { gap: 7px; margin-top: 14px; }
+:is(.page-view[data-page="coaches"],.cp-dialog) .cp-language-flag {
+  display: grid;
+  place-items: center;
+  min-width: 30px;
+  height: 28px;
+  padding: 3px;
+  font-size: 20px;
+  border: 1px solid #ffffff12;
+  border-radius: 5px;
+  background: #ffffff05;
+}
+:is(.page-view[data-page="coaches"],.cp-dialog) .cp-details { gap: 28px; }
+:is(.page-view[data-page="coaches"],.cp-dialog) .cp-card h4 {
+  color: #f5f2f3;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: .08em;
+  margin-bottom: 13px;
+}
+:is(.page-view[data-page="coaches"],.cp-dialog) .cp-bio ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  color: #bbb9bf;
+  font-size: 13px;
+  line-height: 1.65;
+}
+:is(.page-view[data-page="coaches"],.cp-dialog) .cp-bio li {
+  position: relative;
+  padding-left: 17px;
+}
+:is(.page-view[data-page="coaches"],.cp-dialog) .cp-bio li + li { margin-top: 8px; }
+:is(.page-view[data-page="coaches"],.cp-dialog) .cp-bio li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: .7em;
+  width: 5px;
+  height: 5px;
+  border-radius: 1px;
+  background: #f75d66;
+}
+:is(.page-view[data-page="coaches"],.cp-dialog) .cp-bio:has(.cp-photo) {
+  width: min(100%,220px);
+  padding: 8px;
+  border: 1px solid #ffffff14;
+  border-radius: 18px;
+  background: linear-gradient(145deg,#ffffff08,#ffffff00);
+}
+:is(.page-view[data-page="coaches"],.cp-dialog) .cp-bio .cp-photo { border: 0; border-radius: 10px; }
+:is(.page-view[data-page="coaches"],.cp-dialog) .cp-offers {
+  gap: 12px;
+  padding: 0;
+  border: 0;
+}
+:is(.page-view[data-page="coaches"],.cp-dialog) .cp-offers > div {
+  min-width: 0;
+  padding: 20px 18px;
+  border: 1px solid #ffffff13;
+  border-radius: 10px;
+  background: #08080870;
+}
+:is(.page-view[data-page="coaches"],.cp-dialog) .cp-offers > div:first-child {
+  border-color: #ed343b33;
+  background: linear-gradient(145deg,#ed343b12,#08080870);
+}
+:is(.page-view[data-page="coaches"],.cp-dialog) .cp-offers h4 { color: #c3b9be; font-size: 10px; margin-bottom: 12px; }
+:is(.page-view[data-page="coaches"],.cp-dialog) .cp-offers p { font-size: 12px; line-height: 1.65; color: #a9a6ae; }
+:is(.page-view[data-page="coaches"],.cp-dialog) .cp-offers strong {
+  display: block;
+  margin-bottom: 5px;
+  color: #fff;
+  font-family: var(--gym-display);
+  font-size: clamp(30px,7cqw,42px);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -.015em;
+  font-variant-numeric: tabular-nums;
+}
+:is(.page-view[data-page="coaches"],.cp-dialog) .cp-single {
+  margin: 16px 0 24px;
+  padding: 14px 16px;
+  border: 1px solid #ed343b24;
+  border-left: 3px solid #ed343b;
+  border-radius: 7px;
+  background: #ed343b0b;
+  font-size: 12px;
+  line-height: 1.5;
+  font-weight: 600;
+  letter-spacing: .035em;
+  color: #f7bec2;
+}
+:is(.page-view[data-page="coaches"],.cp-dialog) .cp-contacts { gap: 10px; }
+:is(.page-view[data-page="coaches"],.cp-dialog) .cp-contacts > strong { color: #85818a; font-size: 10px; letter-spacing: .12em; margin-bottom: 2px; }
+:is(.page-view[data-page="coaches"],.cp-dialog) .cp-contacts a {
+  gap: 10px;
+  min-height: 54px;
+  padding: 10px 12px;
+  background: #1b191c;
+  border-color: #ffffff18;
+  border-radius: 8px;
+  font-size: 12px;
+  color: #f0edf1;
+}
+:is(.page-view[data-page="coaches"],.cp-dialog) .cp-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+  color: #ff979e;
+  background: #ed343b14;
+  border: 1px solid #ed343b20;
+  font-size: 8px;
+}
+.page-view[data-page="coaches"] .cp-expand::after {
+  content: "";
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 8px;
+  height: 8px;
+  border-top: 1px solid #ff7781;
+  border-right: 1px solid #ff7781;
+  opacity: .75;
+}
+.page-view[data-page="coaches"] .cp-card-clickable:has(.cp-expand:focus-visible) {
+  outline: 2px solid #ff8790;
+  outline-offset: 5px;
+}
+html:not(.mb-standalone) .cp-dialog {
+  width: min(780px,calc(100vw - 32px));
+  border: 1px solid #ed343b50;
+  border-radius: 18px;
+  background: #111012;
+  box-shadow: 0 30px 100px #000b,0 0 70px #ed343b12;
+}
+html:not(.mb-standalone) .cp-dialog::backdrop { background: #050505d9; backdrop-filter: blur(12px); }
+html:not(.mb-standalone) .cp-dialog .cp-close {
+  min-height: 48px;
+  border-left: 1px solid #ffffff15;
+  border-bottom: 1px solid #ffffff15;
+  background: #21171a;
+  font-size: 12px;
+  letter-spacing: .04em;
+}
+html:not(.mb-standalone) .cp-dialog .cp-card { padding: 26px 36px 36px; border: 0; border-radius: 0; box-shadow: none; }
+html:not(.mb-standalone) .cp-dialog .cp-heading { grid-template-columns: 168px minmax(0,1fr); gap: 30px; }
+html:not(.mb-standalone) .cp-dialog .cp-title h3 { font-size: 56px; }
+html:not(.mb-standalone) .cp-dialog .cp-bio ul { font-size: 14px; }
+
+/* Classes: one composed photograph and action panel, with an obvious destination. */
+.page-view[data-page="classes"] .class-feature {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0,1.55fr) minmax(280px,.85fr);
+  align-items: stretch;
+  gap: 0;
+  margin-top: 44px;
+  min-height: 430px;
+  border: 1px solid #ffffff1c;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #141012;
+  box-shadow: 0 25px 60px #0005;
+}
+.page-view[data-page="classes"] .class-feature > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 430px;
+  aspect-ratio: auto;
+  object-fit: cover;
+  object-position: 60% center;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.page-view[data-page="classes"] .class-feature > div {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 44px 36px;
+  border-left: 1px solid #ed343b35;
+  background: radial-gradient(ellipse at 100% 0,#ed343b20,transparent 65%),linear-gradient(155deg,#1b1518,#0b0b0c);
+}
+.page-view[data-page="classes"] .class-feature > div::before {
+  content: "";
+  width: 44px;
+  height: 3px;
+  margin-bottom: 24px;
+  background: #ed343b;
+  box-shadow: 0 0 20px #ed343b45;
+}
+.page-view[data-page="classes"] .class-feature .intro-copy {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.5;
+  color: #eee8ed;
+  max-width: 300px;
+}
+.page-view[data-page="classes"] .schedule-link {
+  min-height: 54px;
+  justify-content: center;
+  margin-top: 32px;
+  padding: 16px 22px;
+  border: 1px solid #ff787e50;
+  border-radius: 7px;
+  background: linear-gradient(135deg,#f13b46,#bb1824);
+  box-shadow: 0 8px 30px #ed343b24,inset 0 1px #ffffff20;
+  color: #fff;
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 650;
+  text-align: center;
+}
+
+/* Clubs: sport-led destination cards with deliberately consistent geometry. */
+.page-view[data-page="clubs"] .journey {
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  align-items: stretch;
+  gap: 24px;
+  margin-top: 44px;
+}
+.page-view[data-page="clubs"] .club-link { display: block; min-width: 0; border-radius: 18px; background: transparent; box-shadow: none; transform: none; }
+.page-view[data-page="clubs"] .club-link article {
+  position: relative;
+  isolation: isolate;
+  height: 100%;
+  min-height: 410px;
+  padding: 36px 30px 28px;
+  border: 1px solid #ffffff20;
+  border-radius: 18px;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 100% 0,#ed343b1b,transparent 60%),linear-gradient(150deg,#1e1519,#0d0d0e 75%);
+  box-shadow: 0 18px 40px #0004;
+}
+.page-view[data-page="clubs"] .club-link article::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 2px;
+  background: linear-gradient(90deg,#b31e2a,#ff5b65 40%,transparent);
+}
+.page-view[data-page="clubs"] .club-link article::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: -80px;
+  top: -100px;
+  width: 280px;
+  height: 280px;
+  border: 1px solid #ed343b1d;
+  border-radius: 50%;
+  box-shadow: 0 0 0 38px #ed343b05,0 0 0 76px #ed343b03;
+  pointer-events: none;
+}
+.page-view[data-page="clubs"] .club-link article > div { position: relative; }
+.page-view[data-page="clubs"] .club-icon {
+  width: 76px;
+  height: 76px;
+  margin: 0 0 44px;
+  filter: brightness(0) saturate(100%) invert(41%) sepia(74%) saturate(3142%) hue-rotate(328deg) brightness(105%) contrast(101%) drop-shadow(0 0 18px #ed343b20);
+  transition: transform .3s var(--gym-ease);
+}
+.page-view[data-page="clubs"] .journey h3 {
+  max-width: 260px;
+  font-family: var(--gym-display);
+  font-size: clamp(38px,4vw,54px);
+  line-height: .98;
+  font-weight: 700;
+  letter-spacing: -.01em;
+}
+.page-view[data-page="clubs"] .club-action {
+  display: block;
+  width: 100%;
+  padding-top: 22px;
+  margin-top: 38px;
+  border-top: 1px solid #ffffff15;
+  color: #ff8d94;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .01em;
+  text-transform: none;
+}
+.page-view[data-page="clubs"] .club-link:focus-visible { outline: 2px solid #ff8790; outline-offset: 5px; }
+
+@media (hover:hover) and (pointer:fine) {
+  .page-view[data-page="coaches"] .cp-card-clickable:hover { border-color: #ed343b70; box-shadow: 0 24px 55px #0006,0 0 28px #ed343b0b; }
+  :is(.page-view[data-page="coaches"],.cp-dialog) .cp-contacts a:hover { border-color: #ed343b65; background: #291a20; }
+  .page-view[data-page="classes"] .schedule-link:hover { background: linear-gradient(135deg,#ff4e58,#d6202d); box-shadow: 0 10px 36px #ed343b38; }
+  .page-view[data-page="clubs"] .club-link:hover article { translate: 0 -5px; border-color: #ed343b6b; box-shadow: 0 26px 50px #0007,0 0 30px #ed343b12; }
+  .page-view[data-page="clubs"] .club-link:hover .club-icon { transform: translateY(-3px); }
+}
+@media (max-width:1000px) {
+  :is(.page-view[data-page="coaches"],.cp-dialog) .cp-card { --coach-pad: 24px; }
+  :is(.page-view[data-page="coaches"],.cp-dialog) .cp-heading { grid-template-columns: 112px minmax(0,1fr); gap: 20px; }
+  .page-view[data-page="clubs"] .journey { gap: 16px; }
+  .page-view[data-page="clubs"] .club-link article { padding: 30px 24px 24px; min-height: 380px; }
+  .page-view[data-page="clubs"] .journey h3 { font-size: 42px; }
+}
+@media (max-width:900px) {
+  #coaches.page-view .coach-grid { grid-template-columns: 1fr; max-width: 680px; margin-inline: auto; }
+  .page-view[data-page="coaches"] .cp-heading { grid-template-columns: 144px minmax(0,1fr); }
+  .page-view[data-page="classes"] .class-feature { grid-template-columns: minmax(0,1.25fr) minmax(250px,1fr); }
+  .page-view[data-page="classes"] .class-feature > div { padding: 34px 28px; }
+}
+@media (max-width:700px) {
+  .page-view:is([data-page="coaches"],[data-page="classes"],[data-page="clubs"]) > .wrap > .intro { padding-bottom: 28px; gap: 24px; }
+  #coaches.page-view .coach-grid,.page-view[data-page="classes"] .class-feature,.page-view[data-page="clubs"] .journey { margin-top: 30px; }
+  .page-view[data-page="classes"] .class-feature { grid-template-columns: 1fr; min-height: 0; }
+  .page-view[data-page="classes"] .class-feature > img { min-height: 0; height: auto; aspect-ratio: 4/3; }
+  .page-view[data-page="classes"] .class-feature > div { padding: 28px; border-left: 0; border-top: 1px solid #ed343b35; }
+  .page-view[data-page="classes"] .class-feature .intro-copy { max-width: 430px; font-size: 20px; }
+  .page-view[data-page="classes"] .schedule-link { margin-top: 24px; }
+  .page-view[data-page="clubs"] .journey { grid-template-columns: 1fr; gap: 18px; }
+  .page-view[data-page="clubs"] .club-link article { min-height: 0; padding: 28px; }
+  .page-view[data-page="clubs"] .club-link article > div { display: grid; grid-template-columns: 68px minmax(0,1fr); gap: 24px; align-items: center; }
+  .page-view[data-page="clubs"] .club-icon { width: 64px; height: 64px; margin: 0; }
+  .page-view[data-page="clubs"] .journey h3 { max-width: none; font-size: 38px; }
+  .page-view[data-page="clubs"] .club-action { margin-top: 28px; padding-top: 20px; }
+}
+@media (max-width:440px) {
+  :is(.page-view[data-page="coaches"],.cp-dialog) .cp-card { --coach-pad: 18px; border-radius: 14px; }
+  :is(.page-view[data-page="coaches"],.cp-dialog) .cp-heading { grid-template-columns: 88px minmax(0,1fr); gap: 16px; padding-bottom: 22px; margin-bottom: 22px; }
+  :is(.page-view[data-page="coaches"],.cp-dialog) .cp-title h3 { font-size: 35px; }
+  :is(.page-view[data-page="coaches"],.cp-dialog) .cp-role { font-size: 9px; letter-spacing: .06em; }
+  :is(.page-view[data-page="coaches"],.cp-dialog) .cp-role-long { font-size: 8px; }
+  :is(.page-view[data-page="coaches"],.cp-dialog) .cp-languages { margin-top: 10px; gap: 5px; }
+  :is(.page-view[data-page="coaches"],.cp-dialog) .cp-language-flag { min-width: 25px; height: 24px; font-size: 17px; }
+  :is(.page-view[data-page="coaches"],.cp-dialog) .cp-details { gap: 22px; }
+  :is(.page-view[data-page="coaches"],.cp-dialog) .cp-offers { gap: 10px; }
+  :is(.page-view[data-page="coaches"],.cp-dialog) .cp-offers > div { padding: 16px 12px; }
+  :is(.page-view[data-page="coaches"],.cp-dialog) .cp-offers strong { font-size: 32px; }
+  :is(.page-view[data-page="coaches"],.cp-dialog) .cp-offers p { font-size: 11px; }
+  :is(.page-view[data-page="coaches"],.cp-dialog) .cp-contacts { grid-template-columns: 1fr; }
+  :is(.page-view[data-page="coaches"],.cp-dialog) .cp-contacts a { font-size: 13px; }
+  html:not(.mb-standalone) .cp-dialog .cp-card { padding: 16px 20px 24px; }
+  html:not(.mb-standalone) .cp-dialog .cp-heading { grid-template-columns: 88px minmax(0,1fr); gap: 16px; }
+  html:not(.mb-standalone) .cp-dialog .cp-title h3 { font-size: 35px; }
+  .page-view[data-page="classes"] .class-feature > div { padding: 24px; }
+  .page-view[data-page="clubs"] .club-link article { padding: 24px; }
+  .page-view[data-page="clubs"] .club-link article > div { grid-template-columns: 54px minmax(0,1fr); gap: 20px; }
+  .page-view[data-page="clubs"] .club-icon { width: 52px; height: 52px; }
+  .page-view[data-page="clubs"] .journey h3 { font-size: 34px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .page-view:is([data-page="coaches"],[data-page="classes"],[data-page="clubs"]) *,
+  html:not(.mb-standalone) .cp-dialog * { transition: none !important; animation: none !important; }
+  .page-view[data-page="classes"] .schedule-link:hover,
+  .page-view[data-page="clubs"] .club-link:hover,
+  .page-view[data-page="clubs"] .club-link:hover .club-icon { transform: none; }
+  .page-view[data-page="clubs"] .club-link:hover article { translate: none; }
+}
