@@ -1,0 +1,392 @@
+/* Shared camera and lighting. Only the real menu occupies the top of the frame. */
+:root { --nav-height: 80px; --flare: #ff3b45; --cut: cubic-bezier(.16,.73,.21,1); }
+.nav { position: sticky; }
+.nav .nav-link { position: relative; }
+.nav .nav-link[aria-current="page"] {
+  background: linear-gradient(0deg,#ff19251c,transparent);
+  border-color: transparent;
+  border-radius: 0;
+  box-shadow: none;
+}
+.nav .nav-link[aria-current="page"]::after {
+  content: ""; position: absolute; bottom: 0; right: 12%; left: 12%; height: 2px;
+  background: linear-gradient(90deg,#de0919,#ff9295,#ed1628);
+  box-shadow: 0 0 12px #ff182d99;
+}
+@media (max-width:800px) { :root { --nav-height: 68px; } }
+@media (max-width:700px) { :root { --nav-height: 95px; } }
+@media (max-width:560px) { :root { --nav-height: 139px; } }
+html:not(.mb-standalone) { scroll-padding-top: calc(var(--nav-height) + 10px); }
+
+/* The copy and links scroll naturally over the sticky lens. The additional
+   travel is enabled only after a plate has actually decoded. */
+.hero.page-view.is-active {
+  --frame-height: clamp(540px,100svh - var(--nav-height),970px);
+  display: block; min-height: 0; padding: 0; overflow: visible;
+}
+.hero-stage {
+  position: sticky; top: min(var(--nav-height),100svh - var(--frame-height));
+  height: var(--frame-height); overflow: hidden; isolation: isolate; pointer-events: none;
+}
+.hero.page-view::after { display: block; position: static; height: 0; background: none; }
+.hero-in {
+  display: flex; flex-direction: column; align-items: flex-start; justify-content: center;
+  min-height: var(--frame-height); margin-top: calc(-1 * var(--frame-height));
+  padding: clamp(32px,5svh,76px) 0;
+}
+.hero-in .eyebrow { margin: 0; }
+.hero-in h1 { font-size: clamp(68px,min(10.3vw,16.4svh),142px); margin-top: 16px; }
+.hero-in .lede { max-width: min(425px,40vw); margin-top: 24px; font-size: clamp(15px,1.25vw,18px); line-height: 1.5; }
+.hero .hero-hours { margin: 24px 0 0; }
+.hero-in .gym-button { min-height: 54px; }
+.hero .hero-plate,.hero-studio,.house-lights { display: none; position: absolute; width: 100%; height: 100%; inset: 0; }
+.hero-stage .hero-camera { transform-origin: 50% 55%; }
+@supports (width: 1cqw) { .hero-stage .hero-shot { inset: 50% auto auto 56%; translate: -56% -50%; } }
+.hero .hero-shade { background: linear-gradient(90deg,#060609f5,#07080bd6 28%,#07080b18 63%,transparent),linear-gradient(0deg,#08080867,transparent 48%); }
+@media (prefers-reduced-motion:no-preference) {
+  .motion-ready .hero.has-plate::after { height: clamp(360px,78svh,870px); }
+  .hero.has-plate :is(.hero-plate,.hero-studio,.house-lights) { display: block; }
+  .motion-ready .hero.has-plate .hero-camera {
+    opacity: calc(.35 + var(--exposure,0) * .65);
+    transform: scale(calc(1.14 - var(--flight,0) * .14));
+  }
+  .hero-studio {
+    opacity: var(--studio,1);
+    background:
+      radial-gradient(ellipse 29% 59% at 85% 46%,#ff162785,transparent),
+      radial-gradient(ellipse 36% 65% at 64% 32%,#788fab73,transparent),
+      radial-gradient(ellipse 29% 8% at 78% 91%,#f525383b,transparent),
+      linear-gradient(162deg,#050607c9 15%,#09090da8 76%,#220508d4);
+  }
+  .hero.has-plate .hero-shade {
+    opacity: clamp(0,1.36 - var(--flight,0) * 2.35,1);
+    background: linear-gradient(90deg,#050509ee,#0a0a0bcc 29%,transparent 56%),
+      radial-gradient(ellipse 38% 45% at 8% 81%,#ed16281a,transparent);
+  }
+  .hero .house-lights { mix-blend-mode: screen; }
+  .house-lights i {
+    position: absolute; top: 13.7%; left: 36.6%; width: 8.2%; height: .26%;
+    translate: -50% -50%; background: #fff6e2; border-radius: 50%;
+    color: #ffba7c; box-shadow: 0 0 5px 1px white,0 0 10px 4px currentColor,0 0 55px 24px currentColor;
+    opacity: clamp(0,(var(--flight,0) - var(--switch,.48)) * 16,1);
+  }
+  .house-lights i::after {
+    content: ""; position: absolute; left: -160%; width: 420%; height: 34cqh;
+    background: radial-gradient(ellipse 45% 94% at 50% 0,currentColor,transparent);
+    opacity: .34; transform: skew(-12deg);
+  }
+  .house-lights i:nth-child(2) { --switch: .56; left: 89.8%; width: 6.4%; }
+  .house-lights i:nth-child(3) { --switch: .64; left: 63.3%; width: 4.4%; top: 17.4%; color: #b1daff; }
+  .house-lights svg {
+    width: 100%; height: 100%; opacity: var(--ignition,0);
+    stroke-width: 9; stroke: #ff0a24; fill: none;
+    filter: drop-shadow(0 0 2px #ff172d) drop-shadow(0 0 6px red) drop-shadow(0 0 15px #fc1228);
+    clip-path: inset(calc((1 - var(--rungs,0) * .42) * 100%) 0 0);
+  }
+  .house-lights::after {
+    content: ""; position: absolute; width: 40%; height: 24%;
+    top: calc(100% - var(--rungs,0) * 38%); left: calc(63% - var(--rungs,0) * 13%);
+    opacity: var(--ignition,0); translate: -50% -50%;
+    background: radial-gradient(ellipse 50% 2%,#fff5da,#ff1833 25%,transparent),radial-gradient(ellipse closest-side,#ff1b2cf0,#ff173344 46%,transparent);
+  }
+  .hero.has-plate .hero-plate { animation: stage-in .44s var(--cut) backwards; }
+}
+@keyframes stage-in { from { opacity: 0; transform: translate3d(3%,0,0); } }
+@media (min-width:601px) and (max-width:1000px) {
+  .hero.page-view.is-active { --frame-height: clamp(460px,100svh - var(--nav-height),740px); }
+  .hero .hero-actions { display: flex; gap: 8px; margin-top: 22px; }
+  .hero-in .gym-button { min-height: 48px; gap: 8px; padding-inline: 12px; font-size: 13px; }
+  .hero-in .lede { max-width: 43vw; }
+}
+@media (max-width:600px) {
+  .hero.page-view.is-active { --frame-height: max(630px,100svh - var(--nav-height)); }
+  .hero .hero-studio {
+    background: radial-gradient(ellipse 48% 31% at 80% 21%,#ff152774,transparent),
+      radial-gradient(ellipse 48% 32% at 26% 17%,#92bad977,transparent),#06070ab3;
+  }
+  .hero .hero-shade,.hero.has-plate .hero-shade {
+    background: linear-gradient(0deg,#070809 6%,#070809dc 26%,#07080980 51%,transparent 66%);
+  }
+  .hero .hero-in { justify-content: end; padding: 18px 0 36px; }
+  .hero-in .eyebrow { font-size: 10px; }
+  .hero-in h1 { margin-top: 12px; font-size: clamp(58px,min(18.6vw,9.8svh),94px); }
+  .hero-in .lede { max-width: 340px; font-size: 14px; margin-top: 16px; }
+  .hero-in .hero-actions { width: 100%; margin-top: 20px; }
+  .hero-in .gym-button { min-height: 48px; }
+  .hero .hero-hours { font-size: 11px; margin-top: 17px; }
+  @supports (width: 1cqw) { .hero-stage .hero-shot { inset: 50% auto auto 51%; translate: -51% -50%; } }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .hero.has-plate .hero-in {
+    transform: translateY(calc(-51% * var(--pull,0)));
+    text-shadow: 0 2px 14px #000a;
+  }
+  .house-lights use { stroke: #fff4ea; stroke-width: 4; }
+}
+
+@media (max-width:600px) and (max-height:775px) {
+  .hero.page-view.is-active { --frame-height: max(490px,100svh - var(--nav-height)); }
+  .hero .hero-in { padding-bottom: 18px; }
+  .hero-in h1 { font-size: clamp(48px,8.6svh,68px); }
+  .hero-in .lede { font-size: 13px; margin-top: 12px; }
+  .hero-in .hero-actions,.hero .hero-hours { margin-top: 13px; }
+}
+
+/* Each heading has its own real photograph. The outer sliver is a second,
+   closer view through a moving diagonal aperture. */
+[data-page="prices"] { --still: url('/gallery/line-80.jpg'); --framing: 70% 38%; }
+[data-page="coaches"] { --still: url('/gallery/line-56.jpg'); --framing: 74% 35%; }
+[data-page="classes"] { --still: url('/gallery/line-75.jpg'); --framing: 65% 19%; }
+[data-page="clubs"] { --still: url('/gallery/line-2.jpg'); --framing: 67% 55%; }
+[data-page="food"] { --still: url('/gallery/line-102.jpg'); --framing: 77% 10%; }
+[data-page="faq"] { --still: url('/gallery/line-97.jpg'); --framing: 70% 75%; }
+[data-page="gallery"] { --still: url('/gallery/line-94.jpg'); --framing: 69% 45%; }
+[data-page="contact"] { --still: url('/gallery/line-106.jpg'); --framing: 67% 34%; }
+[data-page="map"] { --still: url('/gallery/gym-2440.webp'); --framing: 50% 42%; }
+.section.page-view .map-heading { position: relative; isolation: isolate; padding-bottom: 14px; }
+.map-heading .scene { top: -56px; }
+.map-heading .scene-photo { opacity: .5; }
+.map-heading .text-link { text-shadow: 0 1px 4px #000; }
+.section.page-view {
+  padding-top: 0; overflow-x: clip;
+  background: radial-gradient(ellipse 55% 480px at 84% 150px,#a1172226,transparent),var(--gym-background);
+}
+.section.page-view > .wrap > .intro {
+  position: relative; isolation: isolate; display: flex; flex-direction: column;
+  min-height: clamp(272px,25vw,390px); justify-content: center; align-items: flex-start;
+  gap: 16px; padding: clamp(32px,3.4vw,58px) 0; border: 0;
+}
+.section.page-view .intro h2 {
+  font-size: clamp(56px,5.8vw,84px); line-height: .92;
+  margin: 0; letter-spacing: -.014em; max-width: 8em;
+}
+.intro h2 .red { display: block; color: var(--flare); }
+.intro .intro-copy { font-size: 15px; line-height: 1.48; max-width: min(41vw,410px); color: #d1d1d7; }
+.intro .opening-hours { margin: 12px 0 0; font-size: 13px; color: #eee; }
+.intro .eyebrow { color: #ff7479; margin-bottom: 14px; }
+[data-page="faq"] .intro h2 { font-size: clamp(46px,5vw,75px); }
+[data-page="faq"] .intro, [data-page="food"] .intro { margin-bottom: 34px; }
+.scene {
+  position: absolute; top: 0; bottom: 0; left: 50%; width: 100vw; translate: -50% 0;
+  z-index: -1; overflow: hidden; pointer-events: none; background: #060709;
+  border-bottom: 1px solid #fc313340;
+}
+.scene-photo {
+  position: absolute; inset: -38px 0 -38px 26%;
+  background: var(--still) var(--framing) / cover;
+  transform: translate3d(0,var(--parallax-y,0px),0);
+  filter: saturate(.88) contrast(1.08);
+}
+.scene::before,.scene::after { content: ""; position: absolute; inset: 0; pointer-events: none; }
+.scene::before {
+  z-index: 1;
+  background: linear-gradient(90deg,#070709 0%,#070709 25%,#070709c7 38%,#07070913 66%,transparent),
+    linear-gradient(0deg,#080808d9,transparent 45%,#05060a52),
+    radial-gradient(ellipse 45% 45% at 79% 3%,#ffeddb25,transparent);
+}
+.scene-edge {
+  position: absolute; top: 0; bottom: 0; left: 84%; width: 34%;
+  transform: skew(-24deg); overflow: hidden;
+  background: #1c0b0f; border-left: 2px solid #ffb1b5;
+  box-shadow: -1px 0 3px #f90529, -4px 0 14px #f7152890, -9px 0 32px #e5142766;
+}
+.scene-edge::before {
+  content: ""; position: absolute; inset: -25% -22%; transform: skew(24deg);
+  background: linear-gradient(120deg,#fe1028a1,#36050bc9 57%),var(--still) right center / cover;
+  background-blend-mode: multiply; filter: saturate(1.6);
+}
+.scene-edge::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(90deg,#ff27347a,transparent 8%),linear-gradient(118deg,transparent 25%,#ff605c52 46%,transparent 60%);
+}
+.scene::after {
+  z-index: 2; top: auto; height: 2px;
+  background: linear-gradient(90deg,transparent 6%,#b41625 33%,#fd3646 58%,#fff6e4 78%,#ee1427 81%,transparent);
+  box-shadow: 0 0 17px #ff243b70; opacity: .85;
+}
+@media (prefers-reduced-motion:no-preference) {
+  .motion-ready .nav .nav-link[aria-current="page"]::after { animation: gym-rule .45s var(--cut); }
+  .motion-ready .section.is-active .scene-photo { animation: frame-in 1.45s var(--cut) both; }
+  .motion-ready .section.is-active .scene-edge { animation: shutter-in 1.08s var(--cut) both; }
+  .motion-ready .section.is-active .scene-edge::after { animation: glint-in 1.35s ease-out both; }
+  .motion-ready .section.is-active .scene::after { animation: gym-rule .94s .08s var(--cut) backwards; transform-origin: left; }
+}
+@keyframes frame-in {
+  from { scale: 1.17; opacity: .35; }
+  to { scale: 1; opacity: 1; }
+}
+@keyframes shutter-in {
+  from { translate: -138% 0; }
+  to { translate: 0 0; }
+}
+@keyframes glint-in {
+  from { translate: 0 -80%; }
+  to { translate: 0 0; }
+}
+@media (max-width:1000px) {
+  .section.page-view > .wrap > .intro { min-height: 248px; padding: 30px 0; gap: 14px; }
+  .intro .intro-copy { font-size: 14px; }
+  .scene-edge { left: 89%; }
+}
+@media (max-width:600px) {
+  .section.page-view > .wrap > .intro { min-height: 226px; gap: 14px; padding-block: 28px; }
+  .scene-photo { inset: -24px -20% -24px 3%; }
+  .scene::before {
+    background: linear-gradient(90deg,#060608 1%,#060609b5 38%,#06060929 85%),
+      linear-gradient(0deg,#070709ed,#0707094d 55%,#07070923);
+  }
+  .section.page-view .intro h2 { font-size: clamp(47px,11.8vw,64px); }
+  .intro .eyebrow { font-size: 10px; margin-bottom: 11px; }
+  .intro .intro-copy { max-width: 85%; font-size: 13px; text-shadow: 0 1px 5px black; }
+  .intro .opening-hours { font-size: 12px; margin-top: 9px; }
+  [data-page="faq"] .intro,[data-page="food"] .intro { margin-bottom: 24px; }
+  .scene-edge { left: 91%; transform: skew(-18deg); }
+  .scene-edge::before { transform: skew(18deg); }
+}
+
+/* Photographic reveals, portraits and responsive light on interactive surfaces. */
+:is(.club-link,.faq-item,.contact-community) { position: relative; }
+.page-view .membership-pass {
+  position: relative; overflow: hidden; isolation: isolate;
+  background: linear-gradient(116deg,#241518,#100f12 76%);
+}
+.membership-pass::before {
+  content: ""; position: absolute; right: -34px; top: -16px; bottom: -16px; width: 92px;
+  transform: skew(-24deg); border-left: 1px solid #ff656b55;
+  background: linear-gradient(90deg,#ed142815,#e51b2e05 8px,transparent 9px 15px,#e51b2e19 16px,transparent 17px);
+  z-index: -1; pointer-events: none;
+}
+:is(#coaches,.cp-dialog) .cp-heading > .cp-photo {
+  border-radius: 50%; border-color: #ff838771; box-shadow: 0 0 0 5px #f537430b,0 9px 25px #0008,0 0 40px #ff2b3524;
+}
+:is(#coaches,.cp-dialog) .cp-bio:has(.cp-photo) {
+  padding: 0; border-color: #ffc5c628; border-radius: 50%; overflow: hidden;
+}
+:is(#coaches,.cp-dialog) .cp-card {
+  background: radial-gradient(ellipse 80% 35% at 12% 0,#811e2a4d,transparent),
+    linear-gradient(114deg,transparent 77%,#ff405112 77.12%,transparent 77.5%),
+    linear-gradient(155deg,#1b1519,#111113 54%,#0e0d0f);
+}
+#coaches .cp-heading, .cp-dialog .cp-heading { border-image: linear-gradient(90deg,#ff63694a,#ffffff12) 1; }
+@media (max-width:420px) {
+  [data-page="contact"] .contact-grid { grid-template-columns: minmax(0,1fr); }
+}
+.section .floor-detail { background: linear-gradient(145deg,#271316,#101012); border-color: #ed343b38; }
+.floor-plan button[aria-pressed="true"] { box-shadow: inset 0 0 24px #f31b3430,0 0 14px #e014252b; }
+.page-view .gallery-lightbox[open] { background: radial-gradient(ellipse at 68% 36%,#48131c66,transparent 62%),#080808; }
+.page-view .gallery-lightbox[open] img { box-shadow: 0 18px 65px #000b,0 0 1px #ffffff88; }
+.site-footer { position: relative; isolation: isolate; overflow: hidden; }
+.site-footer::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(115deg,transparent 68%,#ff4b5550 68.1%,#e71b2b0a 68.18%,transparent 74%),
+    radial-gradient(ellipse 42% 150% at 94% 100%,#c0132922,transparent);
+}
+.site-footer::after {
+  content: ""; position: absolute; top: -35%; right: -3%; bottom: -35%; width: 32%;
+  background: url('/owner-demo/success-gym-wolf-mark.png') right center/contain no-repeat;
+  opacity: .085; z-index: -1; transform: rotate(-12deg);
+}
+@media (prefers-reduced-motion:no-preference) {
+  .motion-ready .page-view :is(.price-panel,.home-links a,.contact-card,.meal-card,.cp-card,.contact-community,.club-link,.faq-item,.class-feature,.facility-strip figure,.gallery-grid button)::after {
+    content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+    background: radial-gradient(255px circle at var(--light-x,50%) var(--light-y,30%),#ff5b6a22,transparent);
+    opacity: 0; transition: opacity .32s;
+  }
+  .motion-ready .page-view .is-lit:hover::after { opacity: 1; }
+  .motion-ready .page-view .gallery-grid button::after { height: auto; }
+  .motion-ready .club-link.is-revealed .club-icon { animation: object-in .9s var(--cut) var(--reveal-delay,0s) backwards; }
+  .motion-ready .facility-strip figure,.motion-ready .gallery-grid button,.motion-ready .class-feature,
+  .motion-ready .cafe-photo { overflow: hidden; }
+  .motion-ready .page-view :is(.facility-strip figure,.gallery-grid button,.class-feature,.cafe-photo).is-revealed:not(.is-focus-revealed)::before {
+    content: ""; position: absolute; z-index: 2; top: -2%; bottom: -2%; width: 46%; left: 0;
+    pointer-events: none; opacity: 0; transform: skew(-24deg);
+    background: linear-gradient(90deg,transparent,#fff2 75%,#ffffff45 94%,#ff2e464a);
+    border-right: 2px solid #ffbdc5; box-shadow: 6px 0 18px #ff233b9c;
+    animation: lens-edge .94s var(--cut) var(--reveal-delay,0s) backwards;
+  }
+  .motion-ready .page-view :is(.facility-strip figure,.gallery-grid button,.class-feature).is-revealed:not(.is-focus-revealed) img,
+  .motion-ready .floor-detail img {
+    animation: lens-photo 1.08s var(--cut) var(--reveal-delay,0s) backwards;
+  }
+  .motion-ready .page-view :is(.cp-card,.price-panel,.meal-card,.contact-card,.club-link):nth-child(2n) { --reveal-delay: 70ms; }
+  .motion-ready .page-view :is(.gallery-grid button,.cafe-photo):nth-child(3n+2) { --reveal-delay: 85ms; }
+  .motion-ready .page-view :is(.gallery-grid button,.cafe-photo):nth-child(3n) { --reveal-delay: 160ms; }
+  .motion-ready .page-view :is(.price-panel,.contact-card,.meal-card,.cp-card,.contact-community,.membership-pass,.club-link,.faq-item).is-revealed:not(.is-focus-revealed) {
+    animation: surface-in .68s var(--cut) var(--reveal-delay,0s) backwards;
+  }
+  .motion-ready .page-view .faq-item[open] .faq-answer,
+  .motion-ready .page-view .menu-category[open] .menu-items,
+  .motion-ready .cp-dialog[open] .cp-card,
+  .motion-ready .floor-detail > div { animation: surface-in .42s var(--cut) backwards; }
+  .motion-ready .cp-dialog[open]::backdrop,.motion-ready .gallery-lightbox[open]::backdrop {
+    animation: dim-room .34s ease both;
+  }
+  .motion-ready .page-view .faq-item[open] summary::before { animation: dial-in .43s var(--cut); }
+  .motion-ready .gym-button,.motion-ready .schedule-link,
+  .motion-ready .contact-actions a,.motion-ready .gallery-filters button,
+  .motion-ready .food-menu-switch :is(a,button) { position: relative; overflow: hidden; }
+  .motion-ready :is(.gym-button,.schedule-link,.contact-actions a,.gallery-filters button,.food-menu-switch a,.food-menu-switch button):is(:hover,:focus-visible)::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(115deg,transparent 33%,#fff3 49%,transparent 64%);
+    animation: polished-light .65s var(--gym-ease) forwards;
+  }
+}
+@keyframes object-in { from { rotate: -18deg; scale: .77; translate: 0 10%; opacity: .2; } }
+@keyframes surface-in {
+  from { transform: perspective(1100px) translate3d(0,22px,-38px) rotateX(-3deg); opacity: .52; }
+}
+@keyframes dim-room { from { opacity: 0; } to { opacity: 1; } }
+@keyframes dial-in { from { rotate: -90deg; } }
+@keyframes lens-photo {
+  from { scale: 1.11; filter: brightness(.52) saturate(.68); }
+  to { scale: 1; filter: brightness(1) saturate(1); }
+}
+@keyframes lens-edge {
+  0% { translate: -185% 0; opacity: 0; }
+  12%,44% { opacity: .9; }
+  100% { translate: 290% 0; opacity: 0; }
+}
+@keyframes polished-light { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  .motion-ready :is(.cp-heading .cp-photo,.club-icon,.membership-pass,.contact-icon,.facility-arrow) {
+    transition: transform .45s var(--cut),box-shadow .38s,border-color .28s;
+  }
+  .is-lit:is(.cp-card,.club-link,.contact-card,.contact-community) :is(.cp-heading .cp-photo,.club-icon,.contact-icon) {
+    transform: perspective(640px) rotateY(calc(var(--yaw) * 3)) rotateX(calc(var(--pitch) * 3)) scale(1.055);
+  }
+  .price-panel.is-lit .membership-pass:hover {
+    transform: perspective(830px) rotateY(var(--yaw)) rotateX(var(--pitch)) translateY(-4px);
+    box-shadow: 0 10px 24px #0005,0 0 26px #ed132016; border-color: #ff6269aa;
+  }
+  .motion-ready .class-feature img { transition: transform .85s var(--cut); }
+  .motion-ready .class-feature.is-lit img { transform: scale(1.055); }
+}
+/* Native scroll timelines handle image depth and the exit under the menu.
+   Do not animate focused controls, or run a timer while the page is still. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion:no-preference) {
+    .motion-ready .nav::after {
+      inset-inline: 0; height: 2px; transform-origin: left;
+      background: linear-gradient(90deg,#a80e19,#ff293a 96%,#ffe4e7);
+      box-shadow: 0 0 9px #fa192b80;
+      animation: gym-rule linear both; animation-timeline: scroll(root block);
+    }
+    .motion-ready .section.is-active .scene-edge {
+      animation: shutter-in 1.08s var(--cut) backwards,cut-away linear both;
+      animation-timeline: auto,view(block var(--nav-height) 0px);
+      animation-range: normal, exit 0% exit 100%;
+    }
+    .motion-ready .site-footer::after {
+      animation: emblem-in linear both;
+      animation-timeline: view(); animation-range: entry 0% entry 75%;
+    }
+    .motion-ready .page-view .gallery-grid button img { height: 110%; margin-block: 0; position: absolute; inset: -5% 0; }
+    .motion-ready .page-view .gallery-grid button.is-revealed:not(.is-focus-revealed) img {
+      animation: lens-photo 1.08s var(--cut) var(--reveal-delay,0s) backwards,glide-up linear both;
+      animation-timeline: auto,view(block var(--nav-height) 0px);
+    }
+  }
+}
+@keyframes cut-away { to { transform: translateX(32%) skew(-24deg); } }
+@keyframes emblem-in { from { translate: 0 14%; } to { translate: 0 0; } }
+@keyframes glide-up { from { translate: 0 -4%; } to { translate: 0 4%; } }

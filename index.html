@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#070707" />
+  <link rel="icon" href="/owner-demo/success-gym-wolf-mark.png" type="image/png" />
   <link rel="preload" href="/fonts/barlow-condensed-bold.ttf" as="font" type="font/ttf" crossorigin />
   <script>if (/^\/(?:bistro|musclebistro)\/?$/.test(location.pathname) || new URLSearchParams(location.search).has('bistro') || new URLSearchParams(location.search).get('menu') === 'builder') document.documentElement.dataset.bistroLoading='true';</script>
   <style>html[data-bistro-loading] body{visibility:hidden;background:white!important}html[data-bistro-loading]{background:white}</style>
@@ -243,15 +244,54 @@
     <symbol id="contact-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
   </defs></svg>
   <a class="skip-link" href="#main-content">Skip to content</a>
-  <header class="nav"><div class="wrap nav-in"><a class="brand" href="#home"><img class="mark" src="/owner-demo/success-gym-wolf-mark.png" alt="Success Gym wolf emblem" /><span>Success<span class="red">Gym</span></span></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation"><span class="nav-toggle-icon" aria-hidden="true"></span>Menu</button><nav class="nav-actions" id="site-navigation" aria-label="Page navigation"><a class="nav-link" data-tab="prices" href="#prices"><img src="/owner-demo/icons/circle-dot.svg" alt="" />Prices</a><a class="nav-link" data-tab="coaches" href="#coaches"><img src="/owner-demo/icons/person-standing.svg" alt="" />Coaches</a><a class="nav-link" data-tab="classes" href="#classes"><img src="/owner-demo/icons/pilates.svg" alt="" />Classes</a><a class="nav-link" data-tab="clubs" href="#clubs"><img src="/owner-demo/icons/padel-racket.svg" alt="" />Clubs</a><a class="nav-link" data-tab="food" href="#food"><img src="/owner-demo/icons/food.svg" alt="" />Food</a><a class="nav-link" data-tab="faq" href="#faq"><span class="faq-icon" aria-hidden="true">?</span>FAQ</a><a class="nav-link" data-tab="contact" href="#contact"><img src="/owner-demo/icons/hand-heart.svg" alt="" />Contact</a></nav></div></header>
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="#home"><img class="mark" src="/owner-demo/success-gym-wolf-mark.png" alt="Success Gym wolf emblem" /><span>Success<span class="red">Gym</span></span></a>
+      <nav class="nav-actions" id="site-navigation" aria-label="Page navigation">
+        <a class="nav-link" data-tab="prices" href="#prices">Prices</a>
+        <a class="nav-link" data-tab="coaches" href="#coaches">Coaches</a>
+        <a class="nav-link" data-tab="classes" href="#classes">Classes</a>
+        <a class="nav-link" data-tab="clubs" href="#clubs">Clubs</a>
+        <a class="nav-link" data-tab="food" href="#food">Food</a>
+        <a class="nav-link" data-tab="faq" href="#faq">FAQ</a>
+        <a class="nav-link" data-tab="gallery" href="#gallery">Gallery</a>
+        <a class="nav-link" data-tab="contact" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
   <main id="main-content" tabindex="-1">
-    <section class="section page-view" data-page="gallery" id="gallery"><div class="wrap"><p class="eyebrow">Success Gym Samui</p><h2>Inside the gym.</h2><gym-gallery></gym-gallery></div></section>
+    <section class="section page-view" data-page="map" id="map"><div class="wrap">
+      <div class="map-heading"><h2>Gym <span class="red">map.</span></h2><small>Approximate layout</small><a class="text-link" href="#gallery">Gallery ↗</a></div>
+      <gym-map></gym-map>
+    </div></section>
+    <section class="section page-view" data-page="gallery" id="gallery"><div class="wrap">
+      <div class="intro"><div><p class="eyebrow">Success Gym Samui</p><h2>Inside the <span class="red">gym.</span></h2></div><a class="text-link" href="#map">Gym map ↗</a></div>
+      <gym-gallery></gym-gallery>
+    </div></section>
     <section class="hero page-view" data-page="home" id="top">
-      <img class="hero-bg" data-parallax="0.10" src="/gallery/gym-2426-hero-edited.jpg" alt="Success Gym training floor and functional training lane" width="1672" height="941" fetchpriority="high" />
-      <div class="hero-shade"></div>
+      <div class="hero-stage">
+        <div class="hero-camera">
+          <div class="hero-shot">
+            <img class="hero-bg" src="/gallery/gym-2426-hero-edited.jpg" alt="Success Gym training floor and functional training lane" width="1672" height="941" fetchpriority="high" />
+            <div class="house-lights" aria-hidden="true">
+              <i></i><i></i><i></i>
+              <svg viewBox="0 0 1672 941" preserveAspectRatio="none">
+                <path id="floor-lane" d="M946 941L796 584 M1097 941L877 580 M904 896L1081 879 M875 823L1037 809 M852 762L1000 750 M831 710L968 700 M814 665L942 657 M799 627L918 620 M786 592L895 587"/>
+                <use href="#floor-lane"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="hero-studio" aria-hidden="true"></div>
+        <canvas class="hero-plate" aria-hidden="true"></canvas>
+        <div class="hero-shade"></div>
+      </div>
       <div class="wrap hero-in">
         <p class="eyebrow" data-reveal>Success Gym Samui</p>
-        <h1 data-reveal style="--reveal-delay: 70ms">More than<br />a <span class="red">gym.</span></h1>
+        <h1>
+          <span class="hero-line"><span>More than</span></span>
+          <span class="hero-line"><span>A <span class="red">gym.</span></span></span>
+        </h1>
         <p class="lede" data-reveal style="--reveal-delay: 140ms">Strength, cardio, personal training and recovery. All under one roof in Koh Samui.</p>
         <div class="hero-actions" data-reveal style="--reveal-delay: 210ms"><a class="gym-button" href="#prices">View memberships <span aria-hidden="true">↗</span></a><a class="gym-button secondary" href="#contact">Visit the gym <span aria-hidden="true">↗</span></a></div>
         <p class="hero-hours" data-reveal style="--reveal-delay: 280ms">Chaweng, Koh Samui · Open daily 6 AM–10 PM</p>
@@ -266,31 +306,31 @@
     </section>
     <section class="home-explore page-view" data-page="home">
       <div class="wrap">
-        <div class="explore-heading" data-reveal><h2>The space to <span class="red">train.</span></h2><a class="text-link" href="#gallery">View gallery <span aria-hidden="true">↗</span></a></div>
+        <div class="explore-heading" data-reveal><h2>The space to <span class="red">train.</span></h2><div class="map-links"><a class="text-link" href="#map">Gym map ↗</a><a class="text-link" href="#gallery">View gallery <span aria-hidden="true">↗</span></a></div></div>
         <div class="facility-strip">
           <figure data-reveal><a href="#gallery"><img data-parallax="0.06" src="/gallery/gym-2426-hero-edited.jpg" alt="Strength equipment and functional training lane at Success Gym" loading="lazy" width="1672" height="941" /><figcaption><span>Strength &amp; conditioning</span><span class="facility-arrow" aria-hidden="true">↗</span></figcaption></a></figure>
-          <figure data-reveal style="--reveal-delay: 100ms"><a href="#gallery"><img data-parallax="-0.06" src="/gallery/gym-2419.webp" alt="Success Gym cardio equipment" loading="lazy" /><figcaption><span>Cardio</span><span class="facility-arrow" aria-hidden="true">↗</span></figcaption></a></figure>
+          <figure data-reveal style="--reveal-delay: 100ms"><a href="#gallery"><img data-parallax="-0.06" src="/gallery/gym-2419.webp" alt="Treadmills in the Success Gym cardio area" loading="lazy" width="2000" height="1125" /><figcaption><span>Cardio</span><span class="facility-arrow" aria-hidden="true">↗</span></figcaption></a></figure>
         </div>
       </div>
     </section>
 
     <section class="section alt page-view" data-page="clubs" id="clubs"><div class="wrap">
-      <div class="intro" data-reveal><div><p class="eyebrow">Success Clubs</p><h2>Three ways<br /><span class="red">to move.</span></h2></div></div>
+      <div class="intro"><div><p class="eyebrow">Success Clubs</p><h2>Three ways<br /><span class="red">to move.</span></h2></div></div>
       <div class="journey">
-        <a class="club-link" data-reveal href="https://successpadelandpilatessamui.com/padel/" target="_blank" rel="noreferrer"><article><div><img class="club-icon" src="/owner-demo/icons/padel-racket.svg" alt="" /><h3>Success Padel</h3></div><span class="club-action">Visit Padel ↗</span></article></a>
-        <a class="club-link" data-reveal href="https://successpadelandpilatessamui.com/pilates/" target="_blank" rel="noreferrer"><article><div><img class="club-icon" src="/owner-demo/icons/pilates.svg" alt="" /><h3>Success Pilates</h3></div><span class="club-action">Visit Pilates ↗</span></article></a>
-        <a class="club-link" data-reveal href="#contact"><article><div><img class="club-icon" src="/owner-demo/icons/person-standing.svg" alt="" /><h3>Success Running Club</h3></div><span class="club-action">Contact us →</span></article></a>
+        <a class="club-link" data-reveal href="https://successpadelandpilatessamui.com/padel/" target="_blank" rel="noreferrer"><article><div><img class="club-icon" src="/motion/padel.webp" width="512" height="512" alt="" loading="lazy" /><h3>Success Padel</h3></div><span class="club-action">Visit Padel ↗</span></article></a>
+        <a class="club-link" data-reveal href="https://successpadelandpilatessamui.com/pilates/" target="_blank" rel="noreferrer"><article><div><img class="club-icon" src="/motion/pilates.webp" width="512" height="512" alt="" loading="lazy" /><h3>Success Pilates</h3></div><span class="club-action">Visit Pilates ↗</span></article></a>
+        <a class="club-link" data-reveal href="#contact"><article><div><img class="club-icon" src="/motion/running.webp" width="512" height="512" alt="" loading="lazy" /><h3>Success Running Club</h3></div><span class="club-action">Contact us →</span></article></a>
       </div>
     </div></section>
 
     <section class="section page-view" data-page="classes" id="classes"><div class="wrap">
-      <div class="intro" data-reveal><div><p class="eyebrow">Group Training</p><h2>Class<br /><span class="red">schedule.</span></h2></div></div>
-      <div class="class-feature" data-reveal><img src="/gallery/gym-2426-hero-edited.jpg" alt="Functional training area at Success Gym" loading="lazy" /><div><p class="intro-copy">Find the latest class schedule on our Instagram.</p>
+      <div class="intro"><div><p class="eyebrow">Group Training</p><h2>Class<br /><span class="red">schedule.</span></h2></div></div>
+      <div class="class-feature" data-reveal><img src="/gallery/line-90-training.jpg" alt="Agility ladder and footwork drills on the Success Gym training floor" loading="lazy" width="1567" height="1045" /><div><p class="intro-copy">Find the latest class schedule on our Instagram.</p>
       <a class="schedule-link" href="https://www.instagram.com/successgymsamui/" target="_blank" rel="noopener noreferrer">View class schedule</a></div></div>
     </div></section>
 
     <section class="section alt page-view" data-page="prices" id="prices"><div class="wrap">
-      <div class="intro" data-reveal><div><p class="eyebrow">Membership Prices</p><h2>Train your<br /><span class="red">way.</span></h2></div><div><p class="intro-copy">Flexible passes and memberships for visitors, residents, and younger athletes.</p><p class="opening-hours">Open daily · 6:00 AM–10:00 PM</p></div></div>
+      <div class="intro"><div><p class="eyebrow">Membership Prices</p><h2>Train your<br /><span class="red">way.</span></h2></div><div><p class="intro-copy">Flexible passes and memberships for visitors, residents, and younger athletes.</p><p class="opening-hours">Open daily · 6:00 AM–10:00 PM</p></div></div>
       <div class="price-grid">
         <div class="price-panel membership-standard" data-reveal>
           <div class="price-panel-heading"><img src="/owner-demo/icons/dumbbell.svg" alt="" /><h3>Standard Membership</h3></div>
@@ -318,13 +358,13 @@
     </div></section>
 
     <section class="section alt page-view" data-page="coaches" id="coaches"><div class="wrap">
-      <div class="intro" data-reveal><div><p class="eyebrow">Personal Training</p><h2>Meet your<br /><span class="red">coaches.</span></h2></div><p class="intro-copy">Professional personal training with private and small-group packages.</p></div>
+      <div class="intro"><div><p class="eyebrow">Personal Training</p><h2>Meet your<br /><span class="red">coaches.</span></h2></div><p class="intro-copy">Professional personal training with private and small-group packages.</p></div>
       <div class="coach-grid"></div>
     </div></section>
 
     <section class="section page-view" data-page="faq">
       <div class="wrap">
-        <h2>Frequently asked <span class="red">questions.</span></h2>
+        <div class="intro"><div><h2>Frequently asked <span class="red">questions.</span></h2></div></div>
         <section class="faq-group" data-reveal>
           <h3><img class="faq-topic-icon" src="/owner-demo/icons/person-standing.svg" alt="" /><span>Visiting and memberships</span><span lang="th">การเข้าใช้บริการและสมาชิก</span></h3>
           <div class="faq-languages" aria-hidden="true"><span>English</span><span lang="th">ไทย</span></div>
@@ -524,7 +564,7 @@
     </section>
     <section class="section page-view" data-page="contact" id="location">
       <div class="wrap contact-details">
-        <div class="intro" data-reveal><div><p class="eyebrow">Get in touch</p><h2>Contact <span class="red">us.</span></h2></div><p class="intro-copy">Open daily · 6:00 AM–10:00 PM</p></div>
+        <div class="intro"><div><p class="eyebrow">Get in touch</p><h2>Contact <span class="red">us.</span></h2></div><p class="intro-copy">Open daily · 6:00 AM–10:00 PM</p></div>
         <div class="contact-hub">
         <div class="contact-connect">
         <div class="contact-grid">
@@ -544,7 +584,7 @@
     </section>
 
     <section class="section alt page-view" data-page="food"><div class="wrap">
-      <h2>Food &amp; coffee.</h2>
+      <div class="intro"><div><h2>Food &amp; <span class="red">coffee.</span></h2></div></div>
       <div class="food-menu-switch" aria-label="Choose a menu">
         <button type="button" data-food-menu="meals" aria-pressed="true">Food</button>
         <a href="/musclebistro">Muscle Bistro ↗</a>
@@ -662,37 +702,11 @@
     .cafe-heading a:hover, .cafe-heading a:focus-visible { color:#ef4444; }
   </style>
   <script>
-    const galleryLink = document.createElement('a');
-    galleryLink.className = 'nav-link';
-    galleryLink.dataset.tab = 'gallery';
-    galleryLink.href = '#gallery';
-    galleryLink.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8" r="1.5"/><path d="m3 17 6-6 4 4 3-3 5 5"/></svg>Gallery';
-    document.querySelector('[data-tab="contact"]').before(galleryLink);
-    const pageNames = new Set(['home','clubs','classes','coaches','prices','food','gallery','faq','contact']);
+    const pageNames = new Set(['home','clubs','classes','coaches','prices','food','gallery','map','faq','contact']);
     const pageTitles = { home:'Success Gym Samui', clubs:'Success Clubs', classes:'Classes', coaches:'Coaches', prices:'Prices', food:'Muscle Bistro', gallery:'Photo Gallery', faq:'Frequently Asked Questions', contact:'Contact & Location' };
-    const menuToggle = document.querySelector('.nav-toggle');
-    const siteNavigation = document.querySelector('#site-navigation');
-    function closeNavigation() {
-      siteNavigation.classList.remove('is-open');
-      menuToggle.setAttribute('aria-expanded', 'false');
-    }
-    menuToggle.addEventListener('click', () => {
-      const open = menuToggle.getAttribute('aria-expanded') !== 'true';
-      siteNavigation.classList.toggle('is-open', open);
-      menuToggle.setAttribute('aria-expanded', String(open));
-    });
-    siteNavigation.addEventListener('click', event => {
-      if (event.target.closest('a')) closeNavigation();
-    });
-    document.addEventListener('keydown', event => {
-      if (event.key === 'Escape' && menuToggle.getAttribute('aria-expanded') === 'true') {
-        closeNavigation();
-        menuToggle.focus();
-      }
-    });
+    pageTitles.map = 'Gym map';
     function showPage(event) {
       if (location.hash === '#main-content') return;
-      closeNavigation();
       const requested = location.hash.slice(1);
       const pathPage = location.pathname.replace(/^\/+|\/+$/g, '');
       const page = pageNames.has(requested) ? requested : pathPage === 'coaches' ? 'coaches' : 'home';
@@ -743,11 +757,14 @@
     });
   </script>
   <link rel="stylesheet" href="/gallery.css" />
+  <link rel="stylesheet" href="/gym-map.css" />
+  <script src="/gym-map.js" defer></script>
   <script src="/gallery.js" defer></script>
   <link rel="stylesheet" href="/site-design.css" />
   <link rel="stylesheet" href="/site-details.css" />
   <link rel="stylesheet" href="/site-training.css" />
   <link rel="stylesheet" href="/site-catalog.css" />
+  <link rel="stylesheet" href="/site-scenes.css" />
   <script src="/site-motion.js" defer></script>
 </body>
 </html>

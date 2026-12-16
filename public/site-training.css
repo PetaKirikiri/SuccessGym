@@ -323,14 +323,15 @@ html:not(.mb-standalone) .cp-dialog .cp-bio ul { font-size: 14px; }
 }
 .page-view[data-page="clubs"] .club-link article > div { position: relative; }
 .page-view[data-page="clubs"] .club-icon {
-  width: 76px;
-  height: 76px;
-  margin: 0 0 44px;
-  filter: brightness(0) saturate(100%) invert(41%) sepia(74%) saturate(3142%) hue-rotate(328deg) brightness(105%) contrast(101%) drop-shadow(0 0 18px #ed343b20);
-  transition: transform .3s var(--gym-ease);
+  display: block;
+  width: min(95%,192px);
+  height: auto;
+  aspect-ratio: 1;
+  margin: -8px auto 22px;
+  filter: drop-shadow(0 12px 10px #0009) drop-shadow(0 0 30px #e7192b29);
 }
 .page-view[data-page="clubs"] .journey h3 {
-  max-width: 260px;
+  max-width: 285px;
   font-family: var(--gym-display);
   font-size: clamp(38px,4vw,54px);
   line-height: .98;
@@ -356,7 +357,7 @@ html:not(.mb-standalone) .cp-dialog .cp-bio ul { font-size: 14px; }
   :is(.page-view[data-page="coaches"],.cp-dialog) .cp-contacts a:hover { border-color: #ed343b65; background: #291a20; }
   .page-view[data-page="classes"] .schedule-link:hover { background: linear-gradient(135deg,#ff4e58,#d6202d); box-shadow: 0 10px 36px #ed343b38; }
   .page-view[data-page="clubs"] .club-link:hover article { translate: 0 -5px; border-color: #ed343b6b; box-shadow: 0 26px 50px #0007,0 0 30px #ed343b12; }
-  .page-view[data-page="clubs"] .club-link:hover .club-icon { transform: translateY(-3px); }
+  .page-view[data-page="clubs"] .club-link.is-lit .club-icon { transform: perspective(640px) rotateY(calc(var(--yaw) * 4)) rotateX(calc(var(--pitch) * 4)) translateY(-5px) scale(1.07); }
 }
 @media (max-width:1000px) {
   :is(.page-view[data-page="coaches"],.cp-dialog) .cp-card { --coach-pad: 24px; }
@@ -381,8 +382,8 @@ html:not(.mb-standalone) .cp-dialog .cp-bio ul { font-size: 14px; }
   .page-view[data-page="classes"] .schedule-link { margin-top: 24px; }
   .page-view[data-page="clubs"] .journey { grid-template-columns: 1fr; gap: 18px; }
   .page-view[data-page="clubs"] .club-link article { min-height: 0; padding: 28px; }
-  .page-view[data-page="clubs"] .club-link article > div { display: grid; grid-template-columns: 68px minmax(0,1fr); gap: 24px; align-items: center; }
-  .page-view[data-page="clubs"] .club-icon { width: 64px; height: 64px; margin: 0; }
+  .page-view[data-page="clubs"] .club-link article > div { display: grid; grid-template-columns: 112px minmax(0,1fr); gap: 24px; align-items: center; }
+  .page-view[data-page="clubs"] .club-icon { width: 100%; height: auto; margin: 0; }
   .page-view[data-page="clubs"] .journey h3 { max-width: none; font-size: 38px; }
   .page-view[data-page="clubs"] .club-action { margin-top: 28px; padding-top: 20px; }
 }
@@ -406,9 +407,8 @@ html:not(.mb-standalone) .cp-dialog .cp-bio ul { font-size: 14px; }
   html:not(.mb-standalone) .cp-dialog .cp-title h3 { font-size: 35px; }
   .page-view[data-page="classes"] .class-feature > div { padding: 24px; }
   .page-view[data-page="clubs"] .club-link article { padding: 24px; }
-  .page-view[data-page="clubs"] .club-link article > div { grid-template-columns: 54px minmax(0,1fr); gap: 20px; }
-  .page-view[data-page="clubs"] .club-icon { width: 52px; height: 52px; }
-  .page-view[data-page="clubs"] .journey h3 { font-size: 34px; }
+  .page-view[data-page="clubs"] .club-link article > div { grid-template-columns: 29% minmax(0,1fr); gap: 18px; }
+  .page-view[data-page="clubs"] .journey h3 { font-size: clamp(27px,8vw,34px); }
 }
 @media (prefers-reduced-motion:reduce) {
   .page-view:is([data-page="coaches"],[data-page="classes"],[data-page="clubs"]) *,

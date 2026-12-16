@@ -10,13 +10,16 @@ function setup({ reduced = false, desktop = true, intersection = true, url = 'ht
   const window = new Window({ url });
   const { document } = window;
   document.body.innerHTML = `
-    <section class="page-view is-active" data-page="home">
+    <section class="page-view hero is-active" data-page="home">
       <div data-parallax-frame id="frame"><img data-parallax="0.2" id="photo"></div>
       <h1 data-reveal id="hero">Success Gym</h1>
       <div data-reveal id="group"><a href="#prices" id="link">Prices</a></div>
       <div hidden><span data-reveal id="hidden">Hidden</span></div>
     </section>
-    <section class="page-view" data-page="prices"><h2 data-reveal id="prices">Prices</h2></section>
+    <section class="page-view home-services is-active" data-page="home"></section>
+    <section class="page-view" data-page="prices"><h2 data-reveal id="prices">Prices</h2>
+      <article class="price-panel"><span id="pass">Day</span></article>
+    </section>
     <section class="page-view" data-page="food"><h2 data-reveal id="food">Food</h2></section>`;
   const byId = id => document.getElementById(id);
   const rect = { top: -500, bottom: 500, width: 1000, height: 1000 };
@@ -150,6 +153,59 @@ test('hidden documents cancel pending work and resume when visible', () => {
   assert.equal(app.frames.size, 1);
   app.flush();
   assert.equal(app.frames.size, 0);
+  app.window.happyDOM.abort();
+});
+
+test('the opening and service light track scroll in both directions and reset for reduced motion', () => {
+  const app = setup();
+  const hero = app.document.querySelector('.hero');
+  const services = app.document.querySelector('.home-services');
+  hero.getBoundingClientRect = () => app.rect;
+  function scrollTo(top) {
+    app.rect.top = top;
+    app.window.dispatchEvent(new app.window.Event('scroll'));
+    app.flush();
+    return [
+      Number(hero.style.getPropertyValue('--travel')),
+      parseFloat(services.style.getPropertyValue('--beam-x')),
+    ];
+  }
+  assert.deepEqual(scrollTo(68), [0, -100]);
+  assert.deepEqual(scrollTo(-360), [.36, 50]);
+  assert.deepEqual(scrollTo(-1200), [1, 200]);
+  assert.deepEqual(scrollTo(-360), [.36, 50]);
+  app.media.get('(prefers-reduced-motion: reduce)').update(true);
+  assert.deepEqual(scrollTo(-360), [0, -100]);
+  assert.equal(app.frames.size, 0);
+  app.window.happyDOM.abort();
+});
+
+test('card lighting follows a fine pointer only and clears on exit or navigation', () => {
+  const app = setup();
+  app.route('prices');
+  const pass = app.byId('pass');
+  const card = pass.parentElement;
+  card.getBoundingClientRect = () => ({ left: 80, top: 20 });
+  function move(pointerType) {
+    pass.dispatchEvent(new app.window.PointerEvent('pointermove', {
+      bubbles: true, pointerType, clientX: 150, clientY: 60,
+    }));
+    app.flush();
+    return card.classList.contains('is-lit');
+  }
+  assert.equal(move('touch'), false);
+  assert.equal(move('mouse'), true);
+  assert.equal(card.style.getPropertyValue('--light-x'), '70px');
+  assert.equal(card.style.getPropertyValue('--light-y'), '40px');
+  pass.dispatchEvent(new app.window.PointerEvent('pointerout', { bubbles: true }));
+  app.flush();
+  assert.equal(card.classList.contains('is-lit'), false);
+  assert.equal(move('mouse'), true);
+  app.route('home');
+  assert.equal(card.classList.contains('is-lit'), false);
+  app.route('prices');
+  app.media.get('(prefers-reduced-motion: reduce)').update(true);
+  assert.equal(move('mouse'), false);
   app.window.happyDOM.abort();
 });
 

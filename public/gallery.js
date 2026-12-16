@@ -64,10 +64,19 @@ class GymGallery extends HTMLElement {
     this.querySelector('.gallery-more').hidden = end === this.album.photos.length;
   }
   openPhoto(index) {
+    const direction = index < this.current ? -1 : 1;
     this.current = (index + this.album.photos.length) % this.album.photos.length;
     const image = this.dialog.querySelector('img');
     image.referrerPolicy = 'no-referrer';
     image.src = this.imageUrl(this.album.photos[this.current], 2000);
+    image.onload = () => {
+      if (!this.dialog.open || !document.documentElement.classList.contains('motion-ready')) return;
+      image.getAnimations?.().forEach(effect => effect.cancel());
+      image.animate?.([
+        { opacity: .45, transform: `translateX(${direction * 3}%) scale(1.045)` },
+        { opacity: 1, transform: 'none' },
+      ], { duration: 460, easing: 'cubic-bezier(.16,.73,.21,1)' });
+    };
     image.alt = `Success Gym — ${this.album.label}, photo ${this.current + 1}`;
     this.dialog.querySelector('p').textContent = `${this.current + 1} / ${this.album.photos.length} · ${this.album.label}`;
     if (!this.dialog.open) this.dialog.showModal();

@@ -1,0 +1,248 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <defs>
+    <pattern id="rubber" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect width="24" height="24" fill="#35383c"/><path d="M0 24V0H24" fill="none" stroke="#26292d"/>
+    </pattern>
+    <pattern id="grass" width="25" height="25" patternUnits="userSpaceOnUse">
+      <rect width="25" height="25" fill="#456e40"/><path d="M0 0V25" stroke="#537b47" stroke-width="24"/>
+    </pattern>
+    <pattern id="mats" width="33" height="33" patternUnits="userSpaceOnUse">
+      <rect width="33" height="33" fill="#696963"/><path d="M0 33V0H33" stroke="#53534f" fill="none"/>
+    </pattern>
+    <pattern id="lockers" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="15" height="16" fill="#b4b3a9"/><path d="M3 4h5" stroke="#686a6c" stroke-width="2"/>
+    </pattern>
+    <linearGradient id="metal"><stop stop-color="#7a818a"/><stop offset=".45" stop-color="#e1e2e3"/><stop offset="1" stop-color="#878c90"/></linearGradient>
+    <linearGradient id="pad"><stop stop-color="#18191b"/><stop offset=".48" stop-color="#38393e"/><stop offset="1" stop-color="#101113"/></linearGradient>
+    <linearGradient id="red"><stop stop-color="#a41319"/><stop offset=".45" stop-color="#fa4642"/><stop offset="1" stop-color="#cc2422"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="2" dy="4" stdDeviation="2.4" flood-color="#030507" flood-opacity=".7"/>
+    </filter>
+    <g id="bar">
+      <path d="M-36 0H36" stroke="#d8dbd8" stroke-width="3"/>
+      <path d="M-27 -9V9M27 -9V9" stroke="#111316" stroke-width="10"/>
+      <path d="M-27 -9V9M27 -9V9" stroke="#71787c" stroke-width="1.5"/>
+    </g>
+    <g id="bench">
+      <path d="M-14 -20H14M-11 18H11M0 -20V18" fill="none" stroke="#e43634" stroke-width="5"/>
+      <rect x="-8" y="-21" width="16" height="28" rx="3" fill="url(#pad)" stroke="#9f9990"/>
+      <rect x="-8" y="9" width="16" height="12" rx="3" fill="#1b1e21" stroke="#817f7e"/>
+    </g>
+    <g id="bp">
+      <path d="M-19 -20V8M19 -20V8M-19 -16H19" stroke="#d93331" stroke-width="5"/>
+      <use href="#bench" y="5"/><use href="#bar" y="-14"/>
+    </g>
+    <g id="lever">
+      <path d="M-18 17V-16H18V17M0 -16V21M-11 21H11" stroke="#e53834" stroke-width="5" fill="none"/>
+      <path d="M-18 -8L-10 10M18 -8L10 10" stroke="#ff6a59" stroke-width="4"/>
+      <rect x="-8" y="-8" width="16" height="24" rx="4" fill="url(#pad)" stroke="#121315" stroke-width="2"/>
+      <path d="M-24 2h6m36 0h6" stroke="#aaa" stroke-width="3"/>
+      <path d="M-23 -6v16M23 -6v16" stroke="#191a1d" stroke-width="6"/>
+    </g>
+    <g id="press">
+      <path d="M-16 -20V25H16V-20M-21 -20H21" stroke="#d93130" stroke-width="6" fill="none"/>
+      <path d="M-11 -21V19M11 -21V19" stroke="#cfd0ce" stroke-width="3"/>
+      <rect x="-22" y="-19" width="44" height="17" rx="2" fill="url(#pad)" stroke="#a4a6a2"/>
+      <rect x="-8" y="3" width="16" height="25" rx="3" fill="#d22728" stroke="#ff665d"/>
+      <path d="M-23 6H23" fill="none" stroke="#bdbbb3" stroke-width="3"/>
+    </g>
+    <g id="machine">
+      <path d="M-14 -18V14H10M-14 -12H8V18M-2 18H18" stroke="#15171b" stroke-width="6" fill="none"/>
+      <rect x="-21" y="-19" width="13" height="30" rx="4" fill="url(#pad)" stroke="#a0a5a5"/>
+      <rect x="0" y="-11" width="16" height="20" fill="url(#red)" rx="4"/>
+      <path d="M0 17h18" stroke="#929599" stroke-width="4"/>
+    </g>
+    <g id="rack">
+      <rect x="-27" y="-26" width="54" height="54" fill="#191b1e" stroke="#767471"/>
+      <rect x="-24" y="-4" width="48" height="30" fill="#b78552"/>
+      <path d="M-20 10V-22H20V10" fill="none" stroke="#ed3b37" stroke-width="5"/>
+      <use href="#bar" y="-11"/>
+    </g>
+    <g id="tower">
+      <path d="M-22 15V-13H22V15M0 -10V18" stroke="#12151a" fill="none" stroke-width="5"/>
+      <path d="M-22 -10L-10 10M22 -10L10 10" stroke="#b8babc" stroke-width="2"/>
+      <rect x="-30" y="-17" width="13" height="27" fill="url(#pad)" rx="3" stroke="#979ca0"/>
+      <rect x="17" y="-17" width="13" height="27" fill="url(#pad)" rx="3" stroke="#979ca0"/>
+      <rect x="-7" y="8" width="14" height="15" fill="#c22d2c" rx="4"/>
+      <path d="M-15 -4h30" stroke="#b2b5b9" stroke-width="3"/>
+    </g>
+    <g id="dumb">
+      <path d="M0 -6V6" stroke="#dfdad3" stroke-width="4"/>
+      <path d="M-5 -6H5M-5 6H5" stroke="currentColor" stroke-width="7"/>
+    </g>
+    <g id="bells">
+      <rect x="-48" y="-10" width="96" height="20" fill="#17191a" stroke="#8c8d92"/>
+      <use href="#dumb" x="-41"/><use href="#dumb" x="-27"/><use href="#dumb" x="-13"/>
+      <use href="#dumb" x="1"/><use href="#dumb" x="15"/><use href="#dumb" x="29"/><use href="#dumb" x="42"/>
+    </g>
+    <g id="plate">
+      <path d="M-10 -12V12M10 -12V12M-10 0H10" stroke="#d92e29" stroke-width="5"/>
+      <use href="#bar" transform="scale(.55 .8) translate(0 -7)"/><use href="#bar" transform="scale(.55 .8) translate(0 7)"/>
+    </g>
+    <g id="run">
+      <rect x="-13" y="-26" width="26" height="52" rx="4" fill="#181b1e" stroke="#85898f" stroke-width="2"/>
+      <path d="M-10 -19H10M-10 21H10" stroke="#585d62" stroke-width="3"/>
+      <path d="M-13 -6V-18H13V-6" stroke="#a9adb3" stroke-width="3.5" fill="none"/>
+      <rect x="-8" y="-24" width="16" height="10" rx="2" fill="#151719" stroke="#5d6166"/>
+      <path d="M-4 -19h8" stroke="#a2cfd5" stroke-width="2"/>
+    </g>
+    <g id="bike">
+      <path d="M-10 -17H10M0 -17V17M-11 17H11" stroke="currentColor" stroke-width="5"/>
+      <rect x="-6" y="-16" width="12" height="17" rx="3" fill="#16171b"/>
+      <path d="M-9 -5H9" stroke="#dadada" stroke-width="3"/>
+      <rect x="-8" y="5" width="16" height="10" fill="#101113" rx="5"/>
+    </g>
+    <g id="row">
+      <path d="M0 -22V22M-9 -16H9M-9 22H9" stroke="#181a1c" stroke-width="5"/>
+      <rect x="-6" y="2" width="12" height="8" fill="#111214" rx="2"/>
+      <rect x="-6" y="-23" width="12" height="14" fill="#353a3e" rx="5" stroke="#adadad"/>
+    </g>
+    <g id="table">
+      <path d="M-19 -14h14m8 0h14M-19 14h14m8 0h14" stroke="#8f6546" stroke-width="8"/>
+      <rect x="-24" y="-9" width="48" height="18" fill="#be966d" rx="2"/>
+    </g>
+  </defs>
+  <!-- Floor perimeter. Front is at the bottom. -->
+  <path d="M145 14H696V312H920V427H983V564H920V752H900V965H16V752H92V590H16V371H145Z" fill="url(#rubber)" stroke="#babbb9" stroke-width="8"/>
+  <path d="M148 17H400V191H148Z" fill="url(#mats)"/>
+  <path d="M148 242H692V310H496V406H155V311H331V310H148Z" fill="url(#grass)"/>
+  <path d="M921 431H979V560H921Z" fill="url(#grass)"/>
+  <path d="M20 376H175V585H20Z" fill="#45494c"/>
+  <path d="M20 756H241V960H20Z" fill="#5b5144"/>
+  <path d="M245 755H896V961H245Z" fill="#42454a"/>
+  <path d="M362 756H650V812H362ZM288 836H689V887H288ZM332 904H843V959H332Z" fill="#575855" stroke="#c5a343" stroke-width="3"/>
+  <!-- Rear sliding doors, lateral turf access, two mirror partitions, front glazing. -->
+  <g fill="none" stroke="#bfc0be" stroke-width="7">
+    <path d="M400 14V193M145 193H312M485 193H695M145 312H336M494 312H696M145 371H179V448M179 501V590H92M920 427v-9M920 564v8"/>
+    <path d="M15 752H310M361 752H920M244 752V835M244 887V964M128 752V814M128 904V965"/>
+    <path d="M306 432H666M320 561H737"/>
+  </g>
+  <g fill="none" stroke="#9ccddd" stroke-width="5">
+    <path d="M310 193h43m47 0h42M480 14H644M400 51V140M363 752H452M354 965H570M594 965H820"/>
+  </g>
+  <g fill="none" stroke="#ffe3a7" stroke-width="4">
+    <path d="M308 437H663M323 556H734M323 566H734M520 319H909V419M916 570V641M474 745H904M688 53V170M495 186H667"/>
+  </g>
+  <g fill="#a6a8a8" stroke="#191b1e" stroke-width="2">
+    <rect x="300" y="425" width="13" height="14"/><rect x="660" y="425" width="13" height="14"/>
+    <rect x="313" y="554" width="13" height="14"/><rect x="730" y="554" width="13" height="14"/>
+  </g>
+  <g filter="url(#shadow)">
+    <!-- Rear rooms, seen through the opposite doors in LINE 62, 71 and 76. -->
+    <g stroke="#1a1718" stroke-width="4">
+      <circle cx="188" cy="46" r="12" fill="#d53431"/><circle cx="245" cy="46" r="13" fill="#494748"/><circle cx="304" cy="46" r="11" fill="#18181a"/>
+      <rect x="347" y="32" width="33" height="30" fill="#7a9950" stroke="#2b4663" rx="3"/>
+    </g>
+    <use href="#row" x="185" y="157" transform="rotate(180 185 157)"/>
+    <use href="#row" x="216" y="157" transform="rotate(180 216 157)"/>
+    <use href="#row" x="247" y="157" transform="rotate(180 247 157)"/>
+    <use href="#bike" x="377" y="91" color="#a9acac"/><use href="#bike" x="377" y="144" color="#a9acac"/>
+    <use href="#machine" x="445" y="47"/><use href="#machine" x="508" y="47"/>
+    <use href="#lever" x="574" y="47"/><use href="#machine" x="645" y="47"/>
+    <use href="#machine" x="651" y="114" transform="rotate(90 651 114)"/>
+    <use href="#bench" x="475" y="125" transform="rotate(22 475 125)"/>
+    <use href="#bench" x="535" y="125" transform="rotate(22 535 125)"/>
+    <use href="#bench" x="595" y="125" transform="rotate(22 595 125)"/>
+    <use href="#bells" x="540" y="172" color="#696e72"/><use href="#bells" x="640" y="172" color="#696e72"/>
+    <!-- Sled, rings, rig, medicine balls, kettlebells and balance work. -->
+    <path d="M188 201H307V235H188ZM228 201V235M268 201V235" stroke="#f33c35" stroke-width="6" fill="none"/>
+    <g fill="none" stroke="#e5c192" stroke-width="3"><circle cx="238" cy="218" r="6"/><circle cx="257" cy="218" r="6"/></g>
+    <rect x="387" y="199" width="30" height="31" fill="#191a1c"/>
+    <circle cx="395" cy="207" r="6" fill="#c8c037"/><circle cx="409" cy="207" r="6" fill="#c7626b"/>
+    <circle cx="395" cy="221" r="6" fill="#597f89"/><circle cx="409" cy="221" r="6" fill="#62666d"/>
+    <path d="M161 261H190M161 290H190M178 259V292" stroke="#f34540" stroke-width="6"/>
+    <path d="M520 210h78" stroke="#7785a3" stroke-width="16" stroke-dasharray="13 3"/>
+    <use href="#bench" x="631" y="220" transform="rotate(90 631 220)"/>
+    <circle cx="665" cy="265" r="18" fill="#b3a577" stroke="#ece2ba"/>
+    <!-- Main hall, rear leg stations and racks. -->
+    <use href="#machine" x="184" y="342"/><use href="#machine" x="238" y="342"/><use href="#machine" x="295" y="342"/>
+    <use href="#machine" x="329" y="405" transform="rotate(180 329 405)"/>
+    <use href="#machine" x="385" y="405" transform="rotate(180 385 405)"/>
+    <use href="#machine" x="441" y="405" transform="rotate(180 441 405)"/>
+    <use href="#machine" x="496" y="405" transform="rotate(180 496 405)"/>
+    <use href="#press" x="552" y="356"/><use href="#press" x="626" y="356"/>
+    <use href="#press" x="702" y="356"/><use href="#plate" x="772" y="353"/>
+    <use href="#rack" transform="translate(871 357) rotate(90)"/><use href="#rack" transform="translate(871 431) rotate(90)"/>
+    <use href="#rack" transform="translate(871 505) rotate(90)"/><use href="#rack" transform="translate(870 606) rotate(90)"/>
+    <use href="#machine" x="950" y="457"/><use href="#lever" x="950" y="531"/>
+    <!-- Two-sided mirror island. -->
+    <use href="#bp" x="353" y="474"/><use href="#bp" x="445" y="474"/><use href="#bp" x="537" y="474"/>
+    <use href="#bp" x="629" y="474"/><use href="#plate" x="394" y="522"/><use href="#plate" x="540" y="522"/>
+    <use href="#lever" x="704" y="473"/><use href="#plate" x="775" y="471"/><use href="#lever" x="792" y="553"/>
+    <use href="#bench" x="206" y="405"/><use href="#bench" x="206" y="468"/>
+    <use href="#plate" x="293" y="582"/>
+    <g transform="translate(0 592)">
+      <use href="#lever" x="356"/><use href="#lever" x="424"/><use href="#lever" x="492"/>
+      <use href="#lever" x="560"/><use href="#lever" x="628"/><use href="#lever" x="696"/>
+    </g>
+    <!-- Pulleys, curls and dumbbell run parallel to the cardio windows. -->
+    <use href="#tower" x="466" y="651"/><use href="#tower" x="578" y="651"/>
+    <use href="#tower" x="696" y="651"/><use href="#tower" x="810" y="651"/>
+    <path d="M437 640H835" stroke="#989da0" stroke-width="4"/>
+    <use href="#lever" x="360" y="631"/><use href="#bench" x="361" y="688"/>
+    <path d="M347 715V743M401 715V743" stroke="#db3832" stroke-width="5"/>
+    <use href="#bar" x="374" y="718"/><use href="#bar" x="374" y="737"/>
+    <g transform="translate(0 698)">
+      <use href="#bench" x="485"/><use href="#bench" x="555"/><use href="#bench" x="625"/>
+      <use href="#bench" x="695"/><use href="#bench" x="765"/><use href="#bench" x="835"/>
+    </g>
+    <use href="#bells" x="503" y="731" color="#e13731"/><use href="#bells" x="605" y="731" color="#de332e"/>
+    <use href="#bells" x="710" y="731" color="#797e83"/><use href="#bells" x="813" y="731" color="#797e83"/>
+  </g>
+  <!-- Footwork markings face directly down the aisle to the cardio doors. -->
+  <g stroke="#e8e9dd" stroke-width="3" fill="none">
+    <path d="M284 602V736M316 602V736M284 606H316M284 623H316M284 640H316M284 657H316M284 674H316M284 691H316M284 708H316M284 725H316"/>
+    <path id="grid" d="M227 605h42v42h-42ZM241 605v42m14 0v-42M227 619h42m0 14h-42" stroke-width="2"/>
+    <use href="#grid" y="52" stroke="#56b0ae"/>
+    <circle cx="248" cy="722" r="15" stroke="#d4ad47"/>
+    <path d="M180 604V738M207 604V738" stroke-width="14" stroke-linecap="round" stroke-dasharray="1 26"/>
+    <path d="M193 617V738" stroke="#dcabb3" stroke-width="14" stroke-linecap="round" stroke-dasharray="1 26"/>
+  </g>
+  <path d="M102 603V696M186 493V545" stroke="#aa9c83" stroke-width="12"/>
+  <path d="M125 559h48m-48 -9h48" stroke="#de3a37" stroke-width="5" stroke-dasharray="5 5"/>
+  <rect x="369" y="741" width="81" height="8" fill="url(#lockers)"/>
+  <!-- Left side facilities. Internal partition dimensions are unknown. -->
+  <path d="M32 389h123v44H32Z" fill="#926342"/><path d="M34 397H155m-121 12H155m-121 12H155" stroke="#c7a179" stroke-width="5"/>
+  <path d="M35 450V571H156" stroke="url(#lockers)" stroke-width="19" fill="none"/>
+  <path d="M77 544v-37h74v37ZM113 507v37" fill="#2d363c" stroke="#88989b" stroke-width="4"/>
+  <g filter="url(#shadow)">
+    <!-- Street-facing cardio row, middle island and gym-facing row. -->
+    <use href="#run" transform="translate(355 932) rotate(180)"/><use href="#run" transform="translate(394 932) rotate(180)"/>
+    <use href="#run" transform="translate(433 932) rotate(180)"/><use href="#run" transform="translate(472 932) rotate(180)"/>
+    <use href="#run" transform="translate(524 932) rotate(180)"/><use href="#run" transform="translate(563 932) rotate(180)"/>
+    <use href="#run" transform="translate(602 932) rotate(180)"/><use href="#run" transform="translate(641 932) rotate(180)"/>
+    <use href="#run" transform="translate(700 932) rotate(180)"/><use href="#run" transform="translate(739 932) rotate(180)"/>
+    <use href="#run" transform="translate(778 932) rotate(180)"/><use href="#run" transform="translate(817 932) rotate(180)"/>
+    <g transform="translate(-107 0)">
+    <use href="#run" x="417" y="861"/><use href="#run" x="455" y="861"/>
+    <path d="M406 856h22m-22 7h22m-22 7h22m16 0h22m-22 -7h22m-22 -7h22" stroke="#818886" stroke-width="2"/>
+    <use href="#bike" x="500" y="861" color="#fa4343"/><use href="#bike" x="542" y="861" color="#fa4343"/>
+    <use href="#bike" x="590" y="861" color="#b7babc"/><use href="#bike" x="636" y="861" color="#b7babc"/>
+    <defs><g id="stairs">
+      <rect x="-14" y="-21" width="28" height="42" fill="#16171b" stroke="#b8c0c3" stroke-width="4" rx="3"/>
+      <path d="M-11 -7H11m-22 8H11m-22 8H11" stroke="#959697" stroke-width="3"/>
+    </g></defs>
+    <use href="#stairs" x="691" y="861"/><use href="#stairs" x="731" y="861"/><use href="#stairs" x="771" y="861"/>
+    </g>
+    <defs><g id="ski">
+      <path d="M-12 14V-16H12V14" stroke="#0c1012" stroke-width="5" fill="#918367"/>
+      <circle cy="-11" r="9" fill="#11171a" stroke="#b2b8b4" stroke-width="2"/>
+    </g></defs>
+    <use href="#ski" x="263" y="783"/><use href="#ski" x="296" y="783"/>
+    <defs><g id="elliptical">
+      <rect x="-7" y="-22" width="14" height="44" fill="#18191d" rx="5"/>
+      <path d="M-9 -18V19M9 -18V19" stroke="#a4abac" stroke-width="5"/>
+      <path d="M-9 -5V10M9 0V15" stroke="#191a1d" stroke-width="8"/>
+    </g></defs>
+    <use href="#elliptical" x="386" y="783"/><use href="#elliptical" x="423" y="783"/><use href="#elliptical" x="460" y="783"/>
+    <use href="#run" x="506" y="783"/><use href="#run" x="544" y="783"/><use href="#run" x="582" y="783"/>
+    <use href="#run" x="623" y="783"/>
+    <!-- Bistro, desk and turnstile. -->
+    <path d="M31 778H113M31 803H113" stroke="#b2a795" stroke-width="17"/>
+    <use href="#table" x="70" y="898"/><use href="#table" x="70" y="942"/>
+    <path d="M150 794Q183 840 225 794Z" fill="url(#metal)" stroke="#a7acaa" stroke-width="6"/>
+    <path d="M241 842v38m-19 -18h36" stroke="#999e9f" stroke-width="7"/>
+  </g>
+  <path d="M156 965H220" stroke="#131518" stroke-width="12"/>
+  <path d="M188 994V960m-12 13 12-13 12 13" stroke="#fff" stroke-width="5" fill="none"/>
+</svg>

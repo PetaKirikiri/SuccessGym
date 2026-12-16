@@ -1,0 +1,81 @@
+.map-links, .map-heading { display:flex; align-items:center; gap:24px; flex-wrap:wrap }
+#map { padding:20px 0 40px }
+#map > .wrap { max-width: min(1220px, max(1000px,138vh)) }
+.map-heading { justify-content:space-between; margin-bottom:15px }
+.map-heading h2 { font-size:clamp(36px,4vw,48px); margin:0 }
+.map-heading small { font:500 12px/1.3 Inter,Arial,sans-serif; color:#b6b6bb }
+gym-map { display:grid; grid-template-columns: minmax(0, 1.25fr) minmax(340px, 1fr); gap:clamp(16px,3vw,42px); align-items:start }
+gym-map button { font:inherit; color:white; cursor:pointer; min-width:0; background:none; padding:0; border:0 }
+gym-map button:focus-visible { outline:3px solid white; outline-offset:2px; z-index:3 }
+gym-map button:disabled { color:#777; cursor:default }
+.floor-main { position:relative; background:radial-gradient(ellipse at 46% 40%,#232529 10%,#131417 90%); border:1px solid #ffffff26; border-radius:10px; overflow:hidden }
+.floor-viewport { width:100%; aspect-ratio:1; overflow:auto; scrollbar-width:thin; scrollbar-color:#76767b #151519 }
+.floor-plan { position:relative; aspect-ratio:1; container-type:inline-size }
+.floor-plan > img { width:100%; height:auto; display:block; pointer-events:none }
+.floor-plan button { position:absolute; border-radius:3px }
+.floor-plan button span {
+  position:absolute; translate:-50% -50%; font-size:clamp(11px,2.14cqw,17px); line-height:1.1; padding:.35em .55em;
+  background:#0d0e11f5; box-shadow:0 2px 5px #0007,0 0 0 1px #ffffff35; color:white;
+  white-space:nowrap; font-weight:650; border-radius:4px; z-index:1
+}
+.floor-plan button:is(:hover,:focus-visible) { background:#fff1; box-shadow:inset 0 0 0 1px #fff8 }
+.floor-plan button[aria-pressed=true] { background:#ff273323; box-shadow:inset 0 0 0 2px #ff4951 }
+.floor-plan button[aria-pressed=true] span { background:#c51422; box-shadow:0 0 0 1px #ff8f92,0 4px 12px #0009 }
+.floor-tools, .floor-key { position:absolute; right:2.4%; display:flex; align-items:center }
+.floor-tools { top:3%; border:1px solid #ffffff30; border-radius:6px; background:#16171b; box-shadow:0 2px 6px #0005 }
+.floor-tools button, gym-map dialog button { min-height:38px; min-width:36px; font-size:22px; border-radius:5px }
+.floor-tools button:nth-child(2) { font-size:12px; min-width:44px; font-variant-numeric:tabular-nums }
+.floor-tools button:hover:enabled, gym-map dialog button:hover { background:#ffffff18 }
+.floor-key { top:14%; align-items:start; flex-direction:column; gap:6px; color:#c4c6cb; font-size:12px; width:21%; pointer-events:none }
+.floor-key span::before { content:''; display:inline-block; vertical-align:middle; margin-right:9px; width:22px; height:3px; background:#ffe3a7 }
+.floor-key span:nth-child(2)::before { background:#537b47; height:9px }
+.floor-key span:last-child::before { background:#9ccddd }
+.floor-main:has(.floor-tools button:first-child:enabled) .floor-key { display:none }
+#map .floor-detail { min-width:0; background:transparent }
+#map .floor-plan button[aria-pressed=true] { outline:2px solid #fc4f59; outline-offset:-2px }
+.floor-info h3 { font-size:clamp(24px,2.4vw,35px); line-height:1.1; margin:0; letter-spacing:-.035em }
+.floor-info p { color:#bdbec2; font-size:14px; line-height:1.35; margin:6px 0 16px }
+.floor-photo { display:block; position:relative; width:100%; aspect-ratio:1.65; cursor:zoom-in; overflow:hidden; border-radius:7px }
+.floor-photo > img, .floor-strip img { width:100%; height:100%; display:block; object-fit:cover }
+.floor-photo span { position:absolute; bottom:10px; right:10px; background:#000c; border-radius:4px; font:22px/34px Arial; width:34px }
+.floor-strip { display:flex; gap:7px; margin:9px 0 16px }
+.floor-strip button { width:16%; aspect-ratio:1.48; border:2px solid transparent; border-radius:5px; overflow:hidden; opacity:.7 }
+.floor-strip button:hover { opacity:1 }
+.floor-strip button[aria-pressed=true] { border-color:#f33440; opacity:1 }
+.floor-detail ul { padding:0; margin:0; list-style:none }
+.floor-detail li { display:flex; align-items:center; gap:10px; border-top:1px solid #ffffff21; font-size:15px; padding:7px 0 }
+.floor-detail li::before { content:""; width:5px; height:5px; background:#f43e46; border-radius:50%; flex:none }
+gym-map dialog { padding:0; border:none; width:min(96vw,1320px); max-width:96vw; background:#101113; color:#fff; border-radius:8px }
+gym-map dialog::backdrop { background:#000e }
+gym-map dialog img { width:100%; height:auto; max-height:80dvh; object-fit:contain; display:block }
+gym-map dialog div { display:flex; align-items:center; justify-content:center; gap:10px; padding:6px; font-size:14px }
+gym-map dialog button { min-width:44px; min-height:44px }
+gym-map dialog span { text-align:center; flex:1 }
+@media(max-width:800px) {
+  .map-links { flex-direction:column; align-items:flex-end; gap:16px }
+  gym-map { grid-template-columns:minmax(0,1fr); gap:16px }
+  .floor-detail { display:grid; grid-template-columns:46% 1fr; gap:10px 14px }
+  .floor-info { grid-column:1/-1 }
+  .floor-info p { font-size:13px; margin:4px 0 0 }
+  .floor-detail li { font-size:13px; padding:6px 0; gap:6px }
+  .floor-photo { aspect-ratio:1.45 }
+  .floor-strip { flex-wrap:wrap; gap:4px }
+  .floor-strip button { width:calc(33.33% - 3px); aspect-ratio:1.35 }
+}
+@media(max-width:550px) {
+  #map > .wrap { width:calc(100% - 20px) }
+  .map-heading { gap:10px; margin:0 5px 12px }
+  .floor-key { display:none }
+  .floor-tools { right:1%; top:1.5% }
+  .floor-tools button { min-width:27px; min-height:34px; font-size:18px }
+  .floor-tools button:nth-child(2) { min-width:30px; font-size:10px }
+  .floor-plan button span { padding:.3em .32em; font-size:clamp(9px,2.8cqw,15px); font-weight:600 }
+  .floor-detail { gap:10px; padding:0 4px }
+  .floor-detail li { font-size:12px }
+  .floor-photo span { bottom:4px; right:4px; font-size:18px; width:26px; line-height:26px }
+}
+@media(max-width:365px) {
+  #map .map-heading h2 { font-size:32px }
+  .map-heading small { font-size:10px }
+  .map-heading { gap:6px }
+}
